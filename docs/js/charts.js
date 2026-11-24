@@ -694,7 +694,7 @@ function initFeatureRadarChart(predData, prizeType) {
   const chart = getOrInitChart('chart-radar-profile');
   if (!chart) return;
 
-  const { standard, alt } = normalizePrizeKey(prizeType || 'first_prize');
+  const { standard, alt } = normalizePrizeKey(prizeType || 'last_two');
   const radarProfile = predData?.prize_types?.[standard]?.ensemble?.radar_profile ||
                        predData?.prize_types?.[alt]?.ensemble?.radar_profile ||
                        predData?.ensemble?.radar_profile;

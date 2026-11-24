@@ -99,7 +99,7 @@ def _session() -> Any:
             "User-Agent": _random_ua(),
             "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
             "Accept-Language": "th-TH,th;q=0.9,en-US;q=0.8,en;q=0.7",
-            "Accept-Encoding": "gzip, deflate, br",
+            "Accept-Encoding": "gzip, deflate",
             "Connection": "keep-alive",
             "Upgrade-Insecure-Requests": "1",
         }
@@ -436,9 +436,61 @@ def scrape_myhora(session: requests.Session) -> list[DrawRecord]:
 # Source 2: sanook.com
 # ---------------------------------------------------------------------------
 
+def _parse_sanook_jsonld(html: str) -> list[DrawRecord]:
+    """Parse draw records from news.sanook.com/lotto/ JSON-LD articleBody."""
+    records: list[DrawRecord] = []
+    # Match JSON-LD blocks containing articleBody
+    bodies = re.findall(r'"articleBody"\s*:\s*"([^"]+)"', html)
+    for raw_body in bodies:
+        body = (
+            raw_body.replace("\\r\\n", " ")
+            .replace("\\n", " ")
+            .replace("&nbsp;", " ")
+        )
+        date_match = re.search(
+            r"(\d{1,2})\s*(มกราคม|กุมภาพันธ์|มีนาคม|เมษายน|พฤษภาคม|มิถุนายน|"
+            r"กรกฎาคม|สิงหาคม|กันยายน|ตุลาคม|พฤศจิกายน|ธันวาคม)\s*(\d{4})",
+            body,
+        )
+        if not date_match:
+            continue
+        date_thai = date_match.group(0).strip()
+        iso_date = _thai_to_iso(date_thai)
+        if not iso_date:
+            continue
+
+        fp_match = re.search(r"รางวัลที่\s*1[^\d]*(\d{6})", body)
+        if not fp_match:
+            continue
+        first_prize = fp_match.group(1)
+
+        f3_match = re.search(r"เลขหน้า\s*3\s*ตัว[^\d]*(\d{3})\D+(\d{3})", body)
+        front_three = [f3_match.group(1), f3_match.group(2)] if f3_match else []
+
+        b3_match = re.search(r"เลขท้าย\s*3\s*ตัว[^\d]*(\d{3})\D+(\d{3})", body)
+        back_three = [b3_match.group(1), b3_match.group(2)] if b3_match else []
+
+        l2_match = re.search(r"เลขท้าย\s*2\s*ตัว[^\d]*(\d{2})\b", body)
+        last_two = l2_match.group(1) if l2_match else None
+
+        if front_three and back_three and last_two:
+            records.append({
+                "date": iso_date,
+                "date_thai": date_thai,
+                "first_prize": first_prize,
+                "front_three": front_three[:2],
+                "back_three": back_three[:2],
+                "last_two": last_two,
+            })
+    return records
+
+
 def _parse_sanook_page(html: str) -> list[DrawRecord]:
     """Parse sanook.com lottery result page."""
-    records: list[DrawRecord] = []
+    records = _parse_sanook_jsonld(html)
+    if not HAS_SCRAPER_DEPS:
+        return records
+
     soup = BeautifulSoup(html, "lxml")
 
     # sanook lottery results are often in list items or table rows
@@ -458,22 +510,24 @@ def _parse_sanook_page(html: str) -> list[DrawRecord]:
     return records
 
 
-def scrape_sanook(session: requests.Session) -> list[DrawRecord]:
-    """Scrape sanook.com/lotto as Fallback 1."""
-    logger.info("Scraping sanook.com (fallback 1)…")
+def scrape_sanook(session: Any) -> list[DrawRecord]:
+    """Scrape news.sanook.com/lotto/ as Fallback 1."""
+    logger.info("Scraping news.sanook.com/lotto/ (fallback 1)…")
     records: list[DrawRecord] = []
 
     urls = [
-        "https://lottery.sanook.com/",
-        "https://www.sanook.com/lottery/",
-        "https://lottery.sanook.com/history/",
+        "https://news.sanook.com/lotto/",
     ]
-    for url in urls:
-        html = _fetch(url, session)
-        if html:
-            page_records = _parse_sanook_page(html)
-            records.extend(page_records)
+    main_html = _fetch(urls[0], session)
+    if main_html:
+        records.extend(_parse_sanook_page(main_html))
+        # Also check up to 2 recent check links from ItemList
+        check_urls = re.findall(r"https://news\.sanook\.com/lotto/check/\d+/", main_html)
+        for cu in list(dict.fromkeys(check_urls))[:2]:
             _sleep()
+            ch_html = _fetch(cu, session)
+            if ch_html:
+                records.extend(_parse_sanook_page(ch_html))
 
     logger.info("sanook.com: %d raw records", len(records))
     return records
@@ -485,6 +539,8 @@ def scrape_sanook(session: requests.Session) -> list[DrawRecord]:
 
 def _parse_glo_page(html: str) -> list[DrawRecord]:
     """Parse glo.or.th result page."""
+    if not HAS_SCRAPER_DEPS:
+        return []
     records: list[DrawRecord] = []
     soup = BeautifulSoup(html, "lxml")
 
@@ -624,6 +680,8 @@ def scrape_all() -> list[DrawRecord]:
     all_records: list[DrawRecord] = list(existing_records)
     newly_scraped: list[DrawRecord] = []
 
+    existing_latest = existing_records[0].get("date", "") if existing_records else ""
+
     # Source 1: myhora
     try:
         myhora_records = scrape_myhora(session)
@@ -632,8 +690,10 @@ def scrape_all() -> list[DrawRecord]:
     except Exception as exc:
         logger.error("myhora scrape failed: %s", exc)
 
-    # Source 2 (fallback)
-    if len(newly_scraped) < 1:
+    myhora_latest = max((r.get("date", "") for r in newly_scraped), default="")
+
+    # Source 2 (fallback / cross-check whenever myhora failed or didn't find a newer draw)
+    if len(newly_scraped) < 1 or myhora_latest <= existing_latest:
         try:
             sanook_records = scrape_sanook(session)
             newly_scraped.extend(sanook_records)

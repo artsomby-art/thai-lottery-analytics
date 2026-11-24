@@ -2,10 +2,14 @@ name: Update Lottery Data
 
 on:
   schedule:
-    # 1st of every month at 11:00 UTC (18:00 ICT)
-    - cron: '0 11 1 * *'
-    # 16th of every month at 11:00 UTC (18:00 ICT)
-    - cron: '0 11 16 * *'
+    # 16:30 ICT (09:30 UTC) on draw days and shifted dates
+    - cron: '30 9 1,2,16,17,30,31 * *'
+    # 18:00 ICT (11:00 UTC)
+    - cron: '0 11 1,2,16,17,30,31 * *'
+    # 21:00 ICT (14:00 UTC)
+    - cron: '0 14 1,2,16,17,30,31 * *'
+    # 08:00 ICT (01:00 UTC) next-morning self-healing catch-up
+    - cron: '0 1 2,3,17,18,31 * *'
   workflow_dispatch:  # Manual trigger
     inputs:
       force_full_scrape:

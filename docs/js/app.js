@@ -178,8 +178,7 @@ function renderOverviewPredictions(preds) {
   const prizeTypes = [
     { key: 'last_two', altKey: 'last_two', name: 'เลขท้าย 2 ตัว' },
     { key: 'last_three_b', altKey: 'back_three', name: 'เลขท้าย 3 ตัว' },
-    { key: 'last_three_f', altKey: 'front_three', name: 'เลขหน้า 3 ตัว' },
-    { key: 'first_prize', altKey: 'first', name: 'รางวัลที่ 1' }
+    { key: 'last_three_f', altKey: 'front_three', name: 'เลขหน้า 3 ตัว' }
   ];
 
   let html = '<div class="row g-3">';
@@ -190,7 +189,7 @@ function renderOverviewPredictions(preds) {
                   preds?.ensemble?.[pt.altKey] || [];
 
     html += `
-      <div class="col-md-6 col-lg-3">
+      <div class="col-md-4">
         <div class="dash-card p-3 h-100">
           <div class="text-muted small mb-2 fw-bold text-uppercase">${pt.name}</div>
           <div class="d-flex flex-column gap-2">
@@ -249,11 +248,18 @@ function renderPredictionsTables(prizeType) {
         let featureBadges = '<span class="text-muted small">-</span>';
         if (item.feature_breakdown) {
           const fb = item.feature_breakdown;
+          const flowBadge = fb.flow_signal
+            ? `<span class="badge bg-dark border border-success text-success" title="สัญญาณการไหลข้ามรางวัล / Hazard">${fb.flow_signal}</span>`
+            : '';
+          const gapBadge = fb.gap_draws !== undefined
+            ? `<span class="badge bg-dark border border-secondary text-light" title="จำนวนงวดที่เว้นช่วงไม่ออก">เว้น ${fb.gap_draws} งวด</span>`
+            : `<span class="badge bg-dark border border-secondary text-light" title="ระยะกระจาย (max - min)">ห่าง ${fb.span}</span>`;
           featureBadges = `
             <div class="d-flex flex-wrap gap-1">
               <span class="badge bg-dark border border-secondary text-warning" title="ผลรวมแต้ม">แต้ม ${fb.digit_sum}</span>
               <span class="badge bg-dark border border-secondary text-info" title="สัดส่วนคู่:คี่">คู่ ${fb.even_odd}</span>
-              <span class="badge bg-dark border border-secondary text-light" title="ระยะกระจาย (max - min)">ห่าง ${fb.span}</span>
+              ${gapBadge}
+              ${flowBadge}
             </div>
           `;
         }
@@ -322,14 +328,15 @@ function renderPositionalBreakdown(preds, prizeType) {
   const digitSumBadge = document.getElementById('digit-sum-badge');
   if (!container || !target) return;
 
-  if (prizeType !== 'first_prize') {
-    container.classList.add('d-none');
-    return;
-  }
+  const altKey = prizeType === 'last_three_b' ? 'back_three'
+               : prizeType === 'last_three_f' ? 'front_three'
+               : prizeType;
 
-  const breakdown = preds?.prize_types?.first_prize?.ensemble?.positional_breakdown ||
+  const breakdown = preds?.prize_types?.[prizeType]?.ensemble?.positional_breakdown ||
+                    preds?.prize_types?.[altKey]?.ensemble?.positional_breakdown ||
                     preds?.ensemble?.positional_breakdown || [];
-  const digitSum = preds?.prize_types?.first_prize?.ensemble?.digit_sum_analysis ||
+  const digitSum = preds?.prize_types?.[prizeType]?.ensemble?.digit_sum_analysis ||
+                   preds?.prize_types?.[altKey]?.ensemble?.digit_sum_analysis ||
                    preds?.ensemble?.digit_sum_analysis || {};
 
   if (!breakdown.length) {
@@ -339,12 +346,14 @@ function renderPositionalBreakdown(preds, prizeType) {
 
   container.classList.remove('d-none');
   if (digitSumBadge && digitSum.average_sum) {
-    digitSumBadge.textContent = `แต้มรวมเฉลี่ย: ${digitSum.average_sum} (ช่วงปกติ: ${digitSum.expected_range || '20-34'})`;
+    digitSumBadge.textContent = `แต้มรวมเฉลี่ย: ${digitSum.average_sum} (ช่วงปกติ: ${digitSum.expected_range || '6 - 18'})`;
   }
+
+  const colClass = breakdown.length === 2 ? 'col-6' : 'col-12 col-md-4';
 
   target.innerHTML = breakdown.map(pos => {
     return `
-      <div class="col-6 col-md-4 col-lg-2">
+      <div class="${colClass}">
         <div class="p-3 rounded h-100" style="background: var(--bg-tertiary); border: 1px solid var(--border-color);">
           <div class="text-warning fw-bold small mb-2 text-center border-bottom border-dark pb-1">${pos.position_name}</div>
           <div class="d-flex flex-column gap-2">

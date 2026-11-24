@@ -252,11 +252,10 @@
         <!-- Sub-filter buttons -->
         <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-4">
           <div class="filter-scroll-wrapper">
-            <div class="btn-group btn-filter-group" role="group">
-              <button type="button" class="btn stats-filter-btn active" data-prize="last_two">เลขท้าย 2 ตัว</button>
-              <button type="button" class="btn stats-filter-btn" data-prize="last_three_b">เลขท้าย 3 ตัว</button>
-              <button type="button" class="btn stats-filter-btn" data-prize="last_three_f">เลขหน้า 3 ตัว</button>
-              <button type="button" class="btn stats-filter-btn" data-prize="first_prize">รางวัลที่ 1</button>
+            <div class="btn-group btn-filter-group" role="group" aria-label="เลือกประเภทรางวัล">
+              <button type="button" class="btn stats-filter-btn active" data-prize="last_two" aria-pressed="true">เลขท้าย 2 ตัว</button>
+              <button type="button" class="btn stats-filter-btn" data-prize="last_three_b" aria-pressed="false">เลขท้าย 3 ตัว</button>
+              <button type="button" class="btn stats-filter-btn" data-prize="last_three_f" aria-pressed="false">เลขหน้า 3 ตัว</button>
             </div>
           </div>
           <span class="text-muted small"><i class="bi bi-funnel me-1"></i>เลือกประเภทรางวัลเพื่อดูการแจกแจงทางสถิติ</span>
@@ -334,24 +333,23 @@
         <!-- Sub-filter buttons -->
         <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-4">
           <div class="filter-scroll-wrapper">
-            <div class="btn-group btn-filter-group" role="group">
-              <button type="button" class="btn pred-filter-btn active" data-prize="last_two">เลขท้าย 2 ตัว</button>
-              <button type="button" class="btn pred-filter-btn" data-prize="last_three_b">เลขท้าย 3 ตัว</button>
-              <button type="button" class="btn pred-filter-btn" data-prize="last_three_f">เลขหน้า 3 ตัว</button>
-              <button type="button" class="btn pred-filter-btn" data-prize="first_prize">รางวัลที่ 1</button>
+            <div class="btn-group btn-filter-group" role="group" aria-label="เลือกประเภทรางวัลคาดการณ์">
+              <button type="button" class="btn pred-filter-btn active" data-prize="last_two" aria-pressed="true">เลขท้าย 2 ตัว</button>
+              <button type="button" class="btn pred-filter-btn" data-prize="last_three_b" aria-pressed="false">เลขท้าย 3 ตัว</button>
+              <button type="button" class="btn pred-filter-btn" data-prize="last_three_f" aria-pressed="false">เลขหน้า 3 ตัว</button>
             </div>
           </div>
-          <span class="text-muted small"><i class="bi bi-sliders me-1"></i>แสดงผลลัพธ์แยกรายโมเดลและการรวม Ensemble</span>
+          <span class="text-muted small"><i class="bi bi-sliders me-1"></i>แสดงผลลัพธ์แยกรายโมเดลและการรวม Ensemble (เฉพาะ 2 ตัว และ 3 ตัว หน้า/หลัง)</span>
         </div>
 
-        <!-- First Prize Positional Breakdown Card (Active when first_prize is selected) -->
-        <div id="pred-positional-breakdown" class="dash-card p-4 mb-4 d-none">
-          <div class="dash-card-header mb-3">
-            <span><i class="bi bi-bullseye text-warning me-2"></i>วิเคราะห์เลขเด่นรายหลัก รางวัลที่ 1 (Positional Probability Breakdown)</span>
+        <!-- Dual-Tier Positional Breakdown Card (Active for 2-digit and 3-digit front/back) -->
+        <div id="pred-positional-breakdown" class="dash-card p-4 mb-4">
+          <div class="dash-card-header mb-3 d-flex flex-column flex-sm-row align-items-start align-items-sm-center justify-content-between gap-2">
+            <span><i class="bi bi-bullseye text-warning me-2"></i>เจาะเลขเด่นรายหลัก &amp; ช่วงแต้มรวม (Positional Dominant Digits)</span>
             <span id="digit-sum-badge" class="badge bg-dark border border-secondary text-warning">ผลรวมแต้มเฉลี่ย: --</span>
           </div>
           <div id="positional-breakdown-container" class="row g-3">
-            <!-- Dynamically populated 6 columns (หลักแสน ถึง หลักหน่วย) -->
+            <!-- Dynamically populated columns (หลักสิบ-หน่วย หรือ หลักร้อย-สิบ-หน่วย) -->
           </div>
         </div>
 
@@ -422,29 +420,26 @@
           <div class="col-lg-6">
             <div class="dash-card p-3 h-100 d-flex flex-column justify-content-between">
               <div class="dash-card-header mb-2 d-flex flex-column flex-sm-row align-items-start align-items-sm-center justify-content-between gap-2">
-                <span><i class="bi bi-diagram-3-fill text-info me-2"></i>หลักการวิเคราะห์ 5 มิติ (Feature Pattern Engine)</span>
-                <span class="badge bg-dark border border-secondary text-info px-2 py-1">Vectorized Exhaustive</span>
+                <span><i class="bi bi-diagram-3-fill text-info me-2"></i>หลักการวิเคราะห์ Hybrid 3-Layer Engine</span>
+                <span class="badge bg-dark border border-secondary text-info px-2 py-1">2 ตัว &amp; 3 ตัว หน้า/หลัง</span>
               </div>
               <div class="p-2 small text-muted">
                 <div class="mb-2">
-                  <strong class="text-light"><i class="bi bi-calculator text-warning me-1"></i>1. ผลรวมแต้ม (Digit Sum):</strong> คำนวณความน่าจะเป็นแบบ Normal Gaussian Likelihood เทียบค่าสถิติย้อนหลัง 30 ปี
+                  <strong class="text-light"><i class="bi bi-hourglass-split text-warning me-1"></i>Layer 1 — Discrete Hazard Survival:</strong> วัดโอกาสออกตามรอบระยะห่างที่ไม่ออก (Gap Hazard) รายหลักและรายชุดเทียบค่าเฉลี่ยจริง
                 </div>
                 <div class="mb-2">
-                  <strong class="text-light"><i class="bi bi-circle-half text-info me-1"></i>2. สัดส่วน คู่-คี่ (Even/Odd):</strong> วิเคราะห์ทฤษฎีทวินาม (Binomial) เพื่อความสมดุลของโครงสร้างเลข
+                  <strong class="text-light"><i class="bi bi-shuffle text-info me-1"></i>Layer 2 — Cross-Prize Lag &amp; Affinity:</strong> จับการไหลของตัวเลขข้ามรางวัล (3 ตัว &harr; 2 ตัว จากงวดก่อนหน้า) และโครงสร้างเลขพี่น้อง/เลขคู่เด่น
                 </div>
                 <div class="mb-2">
-                  <strong class="text-light"><i class="bi bi-arrow-up-right text-success me-1"></i>3. สัดส่วน สูง-ต่ำ (High/Low):</strong> ตรวจสอบอัตราส่วนกลุ่มต่ำ (0-4) และกลุ่มสูง (5-9)
+                  <strong class="text-light"><i class="bi bi-calculator text-success me-1"></i>Layer 3 — Recency-Weighted 5D Pattern:</strong> วิเคราะห์ผลรวมแต้ม คู่-คี่ สูง-ต่ำ ความหลากหลาย และระยะกระจายแบบถ่วงน้ำหนักความใหม่
                 </div>
                 <div class="mb-2">
-                  <strong class="text-light"><i class="bi bi-grid text-purple me-1" style="color: var(--accent-purple);"></i>4. ความหลากหลาย (Multiplicity):</strong> ตรวจสอบจำนวนเลขไม่ซ้ำ (Unique Digits) ป้องกันการเกิดเลขซ้ำผิดปกติ
-                </div>
-                <div class="mb-2">
-                  <strong class="text-light"><i class="bi bi-arrows-expand text-danger me-1"></i>5. ระยะกระจายตัว (Span):</strong> คำนวณช่วงห่างระหว่างค่าสูงสุดและต่ำสุด (&max; &minus; &min;)
+                  <strong class="text-light"><i class="bi bi-layers text-purple me-1" style="color: var(--accent-purple);"></i>Dual-Slot Pooling:</strong> รวมฐานข้อมูลทั้ง 2 รางวัลของเลขหน้า/ท้าย 3 ตัว เพื่อเพิ่มความแม่นยำรายหลัก
                 </div>
               </div>
               <div class="alert alert-dark border border-secondary small mb-0 mt-2">
                 <i class="bi bi-check-circle-fill text-success me-1"></i>
-                คำนวณแบบ <strong>Vectorized NumPy 1,000,000 หมายเลข</strong> ครบ 5 มิติ เพื่อคัดกรองตัวเลขที่มีโครงสร้างสถิติตรงตามธรรมชาติมากที่สุด
+                โฟกัสเฉพาะชุดตัวเลข <strong>2 ตัว (00–99) และ 3 ตัว (000–999)</strong> พร้อมเจาะเลขเด่นรายหลักเพื่อความแม่นยำสูงสุด
               </div>
             </div>
           </div>

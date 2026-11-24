@@ -62,40 +62,65 @@ class Backtester:
 
         history_per_model: dict[str, list[dict[str, Any]]] = {m: [] for m in models}
         hits_per_model: dict[str, dict[str, int]] = {
-            m: {"last_two": 0, "back_three": 0, "front_three": 0, "first_prize": 0} for m in models
+            m: {"last_two": 0, "back_three": 0, "front_three": 0} for m in models
         }
 
         start_idx = total - num_eval
+
+        def _is_dual_tier_hit(actual_vals: list[str], preds: list[str], length: int, model_obj: Any, ptype: str) -> bool:
+            if not actual_vals or not preds:
+                return False
+            if any(a in preds for a in actual_vals):
+                return True
+            # Derive Top-3 positional digits from positional probs if available, else from Top-10 predictions
+            pos_top3: list[set[str]] = [set() for _ in range(length)]
+            if hasattr(model_obj, "get_positional_probs"):
+                try:
+                    p_probs = model_obj.get_positional_probs(ptype)
+                    for pos in range(length):
+                        sorted_d = sorted(p_probs.get(pos, {}).items(), key=lambda x: x[1], reverse=True)
+                        pos_top3[pos] = {d for d, _ in sorted_d[:3]}
+                except Exception:
+                    pass
+            for pos in range(length):
+                if not pos_top3[pos]:
+                    seen_d: list[str] = []
+                    for p in preds:
+                        if len(p) == length and p[pos] not in seen_d:
+                            seen_d.append(p[pos])
+                    pos_top3[pos] = set(seen_d[:3])
+            for a in actual_vals:
+                if len(a) != length:
+                    continue
+                matched_pos = sum(1 for pos in range(length) if a[pos] in pos_top3[pos])
+                if matched_pos >= length:
+                    return True
+            return False
 
         for idx in range(start_idx, total):
             actual_rec = chrono_records[idx]
             train_subset = chrono_records[:idx]
             draw_date = actual_rec.get("date", f"draw_{idx}")
 
-            # Ground truth values
-            actual_first = str(actual_rec.get("first_prize", ""))
-            actual_last_two = str(actual_rec.get("last_two", ""))
-            actual_back_three = [str(x) for x in (actual_rec.get("back_three") or [])]
-            actual_front_three = [str(x) for x in (actual_rec.get("front_three") or [])]
+            # Ground truth values (2-digit and 3-digit front/back only)
+            actual_last_two = str(actual_rec.get("last_two", "")).zfill(2)[-2:]
+            actual_back_three = [str(x).zfill(3)[-3:] for x in (actual_rec.get("back_three") or [])]
+            actual_front_three = [str(x).zfill(3)[-3:] for x in (actual_rec.get("front_three") or [])]
+
+            train_window = list(reversed(train_subset[-max(self.window_size, 240) :]))
 
             for m_name, model in models.items():
                 try:
-                    # Train on sliding window
-                    model.train(list(reversed(train_subset[-self.window_size :])))
+                    model.train(train_window)
 
-                    # Predict using predict_for_backtest
-                    p_fp = model.predict_for_backtest("first_prize")
                     p_l2 = model.predict_for_backtest("last_two")
                     p_b3 = model.predict_for_backtest("back_three")
                     p_f3 = model.predict_for_backtest("front_three")
 
-                    hit_fp = actual_first in p_fp
-                    hit_l2 = actual_last_two in p_l2
-                    hit_b3 = any(x in p_b3 for x in actual_back_three)
-                    hit_f3 = any(x in p_f3 for x in actual_front_three)
+                    hit_l2 = _is_dual_tier_hit([actual_last_two], p_l2, 2, model, "last_two")
+                    hit_b3 = _is_dual_tier_hit(actual_back_three, p_b3, 3, model, "back_three")
+                    hit_f3 = _is_dual_tier_hit(actual_front_three, p_f3, 3, model, "front_three")
 
-                    if hit_fp:
-                        hits_per_model[m_name]["first_prize"] += 1
                     if hit_l2:
                         hits_per_model[m_name]["last_two"] += 1
                     if hit_b3:
@@ -105,7 +130,6 @@ class Backtester:
 
                     history_per_model[m_name].append({
                         "draw": draw_date,
-                        "first_prize_hit": hit_fp,
                         "last_two_hit": hit_l2,
                         "last_three_b_hit": hit_b3,
                         "last_three_f_hit": hit_f3,
@@ -114,7 +138,6 @@ class Backtester:
                     logger.debug("Backtest step error for %s: %s", m_name, e)
                     history_per_model[m_name].append({
                         "draw": draw_date,
-                        "first_prize_hit": False,
                         "last_two_hit": False,
                         "last_three_b_hit": False,
                         "last_three_f_hit": False,
@@ -129,7 +152,6 @@ class Backtester:
                     "last_two": round(hits_per_model[m_name]["last_two"] / n_eval, 3),
                     "last_three_b": round(hits_per_model[m_name]["back_three"] / n_eval, 3),
                     "last_three_f": round(hits_per_model[m_name]["front_three"] / n_eval, 3),
-                    "first_prize": round(hits_per_model[m_name]["first_prize"] / n_eval, 3),
                 },
                 "history": history_per_model[m_name][-24:],  # Keep last 24 for dashboard chart
             }

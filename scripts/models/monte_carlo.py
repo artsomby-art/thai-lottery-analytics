@@ -17,13 +17,13 @@ from typing import Any
 logger = logging.getLogger("models.monte_carlo")
 
 PRIZE_LENGTHS = {
-    "first_prize": 6,
     "front_three": 3,
     "back_three": 3,
     "last_two": 2,
 }
 
-POSITION_NAMES_6 = ["หลักแสน", "หลักหมื่น", "หลักพัน", "หลักร้อย", "หลักสิบ", "หลักหน่วย"]
+POSITION_NAMES_2 = ["หลักสิบ", "หลักหน่วย"]
+POSITION_NAMES_3 = ["หลักร้อย", "หลักสิบ", "หลักหน่วย"]
 
 
 class MonteCarloEngine:
@@ -112,7 +112,12 @@ class MonteCarloEngine:
         positional_breakdown = []
         for pos in range(num_len):
             total_pos = sum(pos_digit_counts[pos].values()) or 1
-            pos_name = POSITION_NAMES_6[pos] if num_len == 6 else f"หลักที่ {pos + 1}"
+            if num_len == 2:
+                pos_name = POSITION_NAMES_2[pos]
+            elif num_len == 3:
+                pos_name = POSITION_NAMES_3[pos]
+            else:
+                pos_name = f"หลักที่ {pos + 1}"
             top_digits = [
                 {
                     "digit": d,
@@ -129,27 +134,36 @@ class MonteCarloEngine:
         # Digit Sum Statistics
         total_sums = sum(sum_counts.values()) or 1
         avg_sum = round(sum(s * c for s, c in sum_counts.items()) / total_sums, 1)
+        expected_range = "6 - 13" if num_len == 2 else "9 - 18"
 
         return {
             "top10": top_candidates,
             "positional_breakdown": positional_breakdown,
             "digit_sum_analysis": {
                 "average_sum": avg_sum,
-                "expected_range": f"{int(avg_sum - 7)} - {int(avg_sum + 7)}",
+                "expected_range": expected_range,
             },
         }
 
     def predict_for_backtest(self, prize_type: str) -> list[str]:
         """
-        Standalone simulation predict for backtest using empirical historical frequencies.
+        Standalone simulation predict for backtest using empirical historical frequencies (dual-slot pooled).
         """
+        if prize_type not in PRIZE_LENGTHS:
+            return []
         num_len = PRIZE_LENGTHS.get(prize_type, 2)
         pos_counts: dict[int, Counter[str]] = {p: Counter() for p in range(num_len)}
         for rec in self._records:
             val = rec.get(prize_type)
-            num = str(val[0] if isinstance(val, list) else val).zfill(num_len)[-num_len:]
-            for pos, d in enumerate(num):
-                pos_counts[pos][d] += 1
+            if not val:
+                continue
+            vals = val if isinstance(val, list) else [val]
+            for v in vals:
+                num = str(v).strip().zfill(num_len)[-num_len:]
+                if not num.isdigit():
+                    continue
+                for pos, d in enumerate(num):
+                    pos_counts[pos][d] += 1
 
         pos_probs = {}
         for pos in range(num_len):

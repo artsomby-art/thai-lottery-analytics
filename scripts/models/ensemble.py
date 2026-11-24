@@ -21,9 +21,8 @@ from .feature_pattern_model import FeaturePatternModel
 
 logger = logging.getLogger("models.ensemble")
 
-PRIZE_TYPES = ["first_prize", "front_three", "back_three", "last_two"]
+PRIZE_TYPES = ["last_two", "back_three", "front_three"]
 PRIZE_LENGTHS = {
-    "first_prize": 6,
     "front_three": 3,
     "back_three": 3,
     "last_two": 2,
@@ -85,21 +84,25 @@ class EnsembleModel:
         digits = [str(d) for d in range(10)]
 
         # Get distributions from sub-models
+        fp_pos = self.feature_pattern_model.get_positional_probs(prize_type)
         freq_dist = self.frequency_model._distributions.get(prize_type, {})
         markov_pos = self.markov_model.get_positional_probs(prize_type)
         arima_preds = self.arima_model._predictions.get(prize_type, {})
 
         combined_probs: dict[int, dict[str, float]] = {}
 
-        w_freq = self.weights.get("frequency", 0.20)
-        w_markov = self.weights.get("markov", 0.25)
-        w_arima = self.weights.get("arima", 0.15)
-        w_prophet = self.weights.get("prophet", 0.15)
-        w_lstm = self.weights.get("lstm", 0.15)
+        w_fp = self.weights.get("feature_pattern", 0.25)
+        w_freq = self.weights.get("frequency", 0.15)
+        w_markov = self.weights.get("markov", 0.20)
+        w_arima = self.weights.get("arima", 0.10)
+        w_prophet = self.weights.get("prophet", 0.08)
+        w_lstm = self.weights.get("lstm", 0.07)
 
         for pos in range(num_len):
             pos_p: dict[str, float] = {}
             for d in digits:
+                # 3-Layer Hazard & Pattern component
+                fp_score = fp_pos.get(pos, {}).get(d, 0.1)
                 # Frequency component
                 f_score = freq_dist.get(str(pos), {}).get(d, 1.0) / 10.0
                 # Markov transition component
@@ -108,7 +111,8 @@ class EnsembleModel:
                 a_score = arima_preds.get(str(pos), {}).get(d, 0.1)
 
                 val = (
-                    (f_score * w_freq)
+                    (fp_score * w_fp)
+                    + (f_score * w_freq)
                     + (m_score * w_markov)
                     + (a_score * (w_arima + w_prophet + w_lstm))
                 )
@@ -169,7 +173,17 @@ class EnsembleModel:
         max_score = sorted_combined[0][1] if sorted_combined else 1.0
 
         num_len = PRIZE_LENGTHS.get(prize_type, 2)
+        fp_lookup = {
+            item["number"]: item.get("feature_breakdown", {})
+            for item in sub_preds.get("feature_pattern", [])
+        }
+        fp_profile = self.feature_pattern_model._profiles.get(prize_type, {})
+        num_gap_arr = fp_profile.get("num_gap")
+        latest_sources = fp_profile.get("latest_sources", {})
+
         def _get_feature_breakdown(num_str: str) -> dict[str, Any]:
+            if num_str in fp_lookup and fp_lookup[num_str]:
+                return fp_lookup[num_str]
             digits = [int(c) for c in num_str if c.isdigit()]
             if not digits:
                 return {}
@@ -178,13 +192,28 @@ class EnsembleModel:
             hi_cnt = sum(1 for d in digits if d >= 5)
             u_cnt = len(set(digits))
             span = max(digits) - min(digits)
+            gap_d = int(num_gap_arr[int(num_str)]) if num_gap_arr is not None and num_str.isdigit() and int(num_str) < len(num_gap_arr) else 0
+            flow_sig = "โครงสร้าง 5D สมดุล"
+            d_set = set(digits)
+            for src_key, src_label in (
+                ("back_three", "ไหลจาก 3 ตัวท้าย"),
+                ("last_two", "ไหลจาก 2 ตัวล่าง"),
+                ("front_three", "ไหลจาก 3 ตัวหน้า"),
+                ("first_tail3", "ไหลจากท้ายรางวัลที่ 1"),
+            ):
+                if d_set & latest_sources.get(src_key, set()):
+                    flow_sig = src_label
+                    break
             return {
                 "digit_sum": d_sum,
                 "even_odd": f"{ev_cnt}:{num_len - ev_cnt}",
                 "high_low": f"{hi_cnt}:{num_len - hi_cnt}",
                 "unique_digits": u_cnt,
                 "span": span,
-                "pattern_label": f"แต้ม {d_sum} | คู่:คี่ {ev_cnt}:{num_len - ev_cnt} | ห่าง {span}",
+                "gap_draws": gap_d,
+                "hazard_score": 1.0,
+                "flow_signal": flow_sig,
+                "pattern_label": f"แต้ม {d_sum} | คู่:คี่ {ev_cnt}:{num_len - ev_cnt} | {flow_sig}",
             }
 
         ensemble_top = [

@@ -771,8 +771,8 @@
     },
     "lstm": {
       "overall_accuracy": {
-        "last_two": 0.188,
-        "last_three_b": 0.083,
+        "last_two": 0.229,
+        "last_three_b": 0.021,
         "last_three_f": 0.083
       },
       "history": [
@@ -798,7 +798,7 @@
           "draw": "2026-02-01",
           "last_two_hit": false,
           "last_three_b_hit": false,
-          "last_three_f_hit": true
+          "last_three_f_hit": false
         },
         {
           "draw": "2026-02-16",
@@ -826,14 +826,14 @@
         },
         {
           "draw": "2026-04-16",
-          "last_two_hit": false,
-          "last_three_b_hit": false,
+          "last_two_hit": true,
+          "last_three_b_hit": true,
           "last_three_f_hit": false
         },
         {
           "draw": "2026-05-02",
           "last_two_hit": false,
-          "last_three_b_hit": true,
+          "last_three_b_hit": false,
           "last_three_f_hit": false
         },
         {
@@ -862,7 +862,7 @@
         },
         {
           "draw": "2026-07-16",
-          "last_two_hit": false,
+          "last_two_hit": true,
           "last_three_b_hit": false,
           "last_three_f_hit": false
         },
@@ -886,7 +886,7 @@
         },
         {
           "draw": "2026-09-16",
-          "last_two_hit": false,
+          "last_two_hit": true,
           "last_three_b_hit": false,
           "last_three_f_hit": false
         },
@@ -905,12 +905,12 @@
         {
           "draw": "2026-11-01",
           "last_two_hit": false,
-          "last_three_b_hit": true,
+          "last_three_b_hit": false,
           "last_three_f_hit": false
         },
         {
           "draw": "2026-11-16",
-          "last_two_hit": false,
+          "last_two_hit": true,
           "last_three_b_hit": false,
           "last_three_f_hit": false
         },
@@ -918,7 +918,7 @@
           "draw": "2026-12-01",
           "last_two_hit": false,
           "last_three_b_hit": false,
-          "last_three_f_hit": true
+          "last_three_f_hit": false
         }
       ]
     },

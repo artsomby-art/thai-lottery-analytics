@@ -771,8 +771,8 @@
     },
     "lstm": {
       "overall_accuracy": {
-        "last_two": 0.083,
-        "last_three_b": 0.042,
+        "last_two": 0.104,
+        "last_three_b": 0.0,
         "last_three_f": 0.083
       },
       "history": [
@@ -780,7 +780,7 @@
           "draw": "2026-01-01",
           "last_two_hit": false,
           "last_three_b_hit": false,
-          "last_three_f_hit": false
+          "last_three_f_hit": true
         },
         {
           "draw": "2026-01-17",
@@ -816,7 +816,7 @@
           "draw": "2026-04-01",
           "last_two_hit": false,
           "last_three_b_hit": false,
-          "last_three_f_hit": true
+          "last_three_f_hit": false
         },
         {
           "draw": "2026-04-16",
@@ -840,11 +840,11 @@
           "draw": "2026-06-01",
           "last_two_hit": false,
           "last_three_b_hit": false,
-          "last_three_f_hit": false
+          "last_three_f_hit": true
         },
         {
           "draw": "2026-06-16",
-          "last_two_hit": false,
+          "last_two_hit": true,
           "last_three_b_hit": false,
           "last_three_f_hit": false
         },
@@ -888,7 +888,7 @@
           "draw": "2026-10-01",
           "last_two_hit": false,
           "last_three_b_hit": false,
-          "last_three_f_hit": true
+          "last_three_f_hit": false
         },
         {
           "draw": "2026-10-16",

@@ -342,109 +342,109 @@
         "lstm": {
           "top10": [
             {
-              "number": "06",
+              "number": "83",
               "score": 1.0
             },
             {
+              "number": "86",
+              "score": 0.9386
+            },
+            {
+              "number": "81",
+              "score": 0.7632
+            },
+            {
+              "number": "88",
+              "score": 0.7512
+            },
+            {
               "number": "03",
-              "score": 0.8799
+              "score": 0.6387
             },
             {
-              "number": "26",
-              "score": 0.8433
+              "number": "06",
+              "score": 0.5995
             },
             {
-              "number": "46",
-              "score": 0.8252
+              "number": "80",
+              "score": 0.5975
             },
             {
-              "number": "23",
-              "score": 0.742
+              "number": "85",
+              "score": 0.5187
             },
             {
-              "number": "43",
-              "score": 0.7261
-            },
-            {
-              "number": "56",
-              "score": 0.63
+              "number": "82",
+              "score": 0.4925
             },
             {
               "number": "01",
-              "score": 0.6249
-            },
-            {
-              "number": "96",
-              "score": 0.6167
-            },
-            {
-              "number": "76",
-              "score": 0.6111
+              "score": 0.4874
             }
           ],
-          "weight": 0.083
+          "weight": 0.104
         },
         "monte_carlo": {
           "top10": [
             {
               "number": "71",
               "score": 1.0,
-              "sim_hits": 835,
-              "percentage": 1.67
+              "sim_hits": 845,
+              "percentage": 1.69
             },
             {
               "number": "31",
-              "score": 0.9425,
-              "sim_hits": 787,
-              "percentage": 1.57
+              "score": 0.9373,
+              "sim_hits": 792,
+              "percentage": 1.58
             },
             {
               "number": "70",
-              "score": 0.8647,
-              "sim_hits": 722,
-              "percentage": 1.44
-            },
-            {
-              "number": "33",
-              "score": 0.8431,
-              "sim_hits": 704,
-              "percentage": 1.41
+              "score": 0.858,
+              "sim_hits": 725,
+              "percentage": 1.45
             },
             {
               "number": "73",
-              "score": 0.8407,
+              "score": 0.8308,
               "sim_hits": 702,
               "percentage": 1.4
             },
             {
+              "number": "33",
+              "score": 0.8249,
+              "sim_hits": 697,
+              "percentage": 1.39
+            },
+            {
               "number": "30",
-              "score": 0.7952,
-              "sim_hits": 664,
-              "percentage": 1.33
+              "score": 0.7822,
+              "sim_hits": 661,
+              "percentage": 1.32
             },
             {
               "number": "81",
-              "score": 0.7665,
-              "sim_hits": 640,
-              "percentage": 1.28
+              "score": 0.7657,
+              "sim_hits": 647,
+              "percentage": 1.29
             },
             {
               "number": "01",
-              "score": 0.7569,
-              "sim_hits": 632,
-              "percentage": 1.26
+              "score": 0.7538,
+              "sim_hits": 637,
+              "percentage": 1.27
             },
             {
               "number": "39",
-              "score": 0.7545,
-              "sim_hits": 630,
-              "percentage": 1.26
+              "score": 0.7396,
+              "sim_hits": 625,
+              "percentage": 1.25
             },
             {
               "number": "76",
-              "score": 0.7449,
-              "sim_hits": 622,
-              "percentage": 1.24
+              "score": 0.7385,
+              "sim_hits": 624,
+              "percentage": 1.25
             }
           ],
           "weight": 0.083
@@ -474,7 +474,7 @@
           },
           {
             "number": "33",
-            "score": 0.7227,
+            "score": 0.7182,
             "model_votes": [
               "markov",
               "monte_carlo"
@@ -492,29 +492,8 @@
             }
           },
           {
-            "number": "76",
-            "score": 0.6476,
-            "model_votes": [
-              "frequency",
-              "arima",
-              "lstm",
-              "monte_carlo"
-            ],
-            "feature_breakdown": {
-              "digit_sum": 13,
-              "even_odd": "1:1",
-              "high_low": "2:0",
-              "unique_digits": 2,
-              "span": 1,
-              "gap_draws": 47,
-              "hazard_score": 1.0,
-              "flow_signal": "ไหลจาก 3 ตัวท้าย",
-              "pattern_label": "แต้ม 13 | คู่:คี่ 1:1 | ไหลจาก 3 ตัวท้าย"
-            }
-          },
-          {
             "number": "71",
-            "score": 0.6316,
+            "score": 0.633,
             "model_votes": [
               "frequency",
               "arima",
@@ -534,7 +513,7 @@
           },
           {
             "number": "73",
-            "score": 0.5781,
+            "score": 0.5761,
             "model_votes": [
               "frequency",
               "arima",
@@ -554,27 +533,47 @@
             }
           },
           {
-            "number": "56",
-            "score": 0.5239,
+            "number": "76",
+            "score": 0.5646,
+            "model_votes": [
+              "frequency",
+              "arima",
+              "monte_carlo"
+            ],
+            "feature_breakdown": {
+              "digit_sum": 13,
+              "even_odd": "1:1",
+              "high_low": "2:0",
+              "unique_digits": 2,
+              "span": 1,
+              "gap_draws": 47,
+              "hazard_score": 1.0,
+              "flow_signal": "ไหลจาก 3 ตัวท้าย",
+              "pattern_label": "แต้ม 13 | คู่:คี่ 1:1 | ไหลจาก 3 ตัวท้าย"
+            }
+          },
+          {
+            "number": "82",
+            "score": 0.5233,
             "model_votes": [
               "markov",
               "lstm"
             ],
             "feature_breakdown": {
-              "digit_sum": 11,
-              "even_odd": "1:1",
-              "high_low": "2:0",
+              "digit_sum": 10,
+              "even_odd": "2:0",
+              "high_low": "1:1",
               "unique_digits": 2,
-              "span": 1,
-              "gap_draws": 41,
+              "span": 6,
+              "gap_draws": 258,
               "hazard_score": 1.0,
               "flow_signal": "ไหลจาก 3 ตัวหน้า",
-              "pattern_label": "แต้ม 11 | คู่:คี่ 1:1 | ไหลจาก 3 ตัวหน้า"
+              "pattern_label": "แต้ม 10 | คู่:คี่ 2:0 | ไหลจาก 3 ตัวหน้า"
             }
           },
           {
             "number": "72",
-            "score": 0.4905,
+            "score": 0.4916,
             "model_votes": [
               "feature_pattern",
               "frequency"
@@ -593,7 +592,7 @@
           },
           {
             "number": "00",
-            "score": 0.4425,
+            "score": 0.4435,
             "model_votes": [
               "markov",
               "prophet"
@@ -612,7 +611,7 @@
           },
           {
             "number": "19",
-            "score": 0.4392,
+            "score": 0.4402,
             "model_votes": [
               "markov"
             ],
@@ -630,7 +629,7 @@
           },
           {
             "number": "21",
-            "score": 0.4392,
+            "score": 0.4402,
             "model_votes": [
               "markov"
             ],
@@ -653,7 +652,7 @@
           "markov": 0.271,
           "arima": 0.083,
           "prophet": 0.08,
-          "lstm": 0.083,
+          "lstm": 0.104,
           "monte_carlo": 0.083
         },
         "positional_breakdown": [
@@ -663,7 +662,7 @@
             "top_digits": [
               {
                 "digit": "7",
-                "probability": 12.6
+                "probability": 12.7
               },
               {
                 "digit": "3",
@@ -671,7 +670,7 @@
               },
               {
                 "digit": "8",
-                "probability": 10.3
+                "probability": 10.2
               }
             ]
           },
@@ -681,11 +680,11 @@
             "top_digits": [
               {
                 "digit": "1",
-                "probability": 12.6
+                "probability": 12.7
               },
               {
                 "digit": "0",
-                "probability": 11.7
+                "probability": 11.6
               },
               {
                 "digit": "3",
@@ -1079,107 +1078,107 @@
         "lstm": {
           "top10": [
             {
-              "number": "407",
-              "score": 0.1987
+              "number": "103",
+              "score": 0.228
             },
             {
-              "number": "407",
-              "score": 0.1987
+              "number": "103",
+              "score": 0.228
             },
             {
-              "number": "407",
-              "score": 0.1987
+              "number": "103",
+              "score": 0.228
             },
             {
-              "number": "407",
-              "score": 0.1987
+              "number": "103",
+              "score": 0.228
             },
             {
-              "number": "113",
-              "score": 0.1776
+              "number": "711",
+              "score": 0.1347
             },
             {
-              "number": "113",
-              "score": 0.1776
+              "number": "711",
+              "score": 0.1347
             },
             {
-              "number": "113",
-              "score": 0.1776
+              "number": "711",
+              "score": 0.1347
             },
             {
-              "number": "641",
-              "score": 0.1551
+              "number": "577",
+              "score": 0.1216
             },
             {
-              "number": "641",
-              "score": 0.1551
+              "number": "577",
+              "score": 0.1216
             },
             {
-              "number": "641",
-              "score": 0.1551
+              "number": "577",
+              "score": 0.1216
             }
           ],
-          "weight": 0.083
+          "weight": 0.104
         },
         "monte_carlo": {
           "top10": [
             {
-              "number": "615",
+              "number": "919",
               "score": 1.0,
-              "sim_hits": 111,
+              "sim_hits": 108,
               "percentage": 0.22
             },
             {
-              "number": "919",
-              "score": 0.955,
+              "number": "615",
+              "score": 0.9815,
               "sim_hits": 106,
               "percentage": 0.21
             },
             {
               "number": "814",
-              "score": 0.8829,
+              "score": 0.9259,
+              "sim_hits": 100,
+              "percentage": 0.2
+            },
+            {
+              "number": "609",
+              "score": 0.9074,
               "sim_hits": 98,
               "percentage": 0.2
             },
             {
               "number": "915",
-              "score": 0.8829,
-              "sim_hits": 98,
-              "percentage": 0.2
-            },
-            {
-              "number": "609",
-              "score": 0.8739,
-              "sim_hits": 97,
-              "percentage": 0.19
-            },
-            {
-              "number": "115",
-              "score": 0.8649,
+              "score": 0.8889,
               "sim_hits": 96,
               "percentage": 0.19
             },
             {
-              "number": "619",
-              "score": 0.8559,
-              "sim_hits": 95,
+              "number": "616",
+              "score": 0.8889,
+              "sim_hits": 96,
+              "percentage": 0.19
+            },
+            {
+              "number": "115",
+              "score": 0.8889,
+              "sim_hits": 96,
               "percentage": 0.19
             },
             {
               "number": "936",
-              "score": 0.8378,
-              "sim_hits": 93,
+              "score": 0.8796,
+              "sim_hits": 95,
               "percentage": 0.19
             },
             {
-              "number": "616",
-              "score": 0.8378,
-              "sim_hits": 93,
+              "number": "619",
+              "score": 0.8796,
+              "sim_hits": 95,
               "percentage": 0.19
             },
             {
-              "number": "871",
-              "score": 0.8108,
+              "number": "881",
+              "score": 0.8333,
               "sim_hits": 90,
               "percentage": 0.18
             }
@@ -1210,7 +1209,7 @@
           },
           {
             "number": "919",
-            "score": 0.8541,
+            "score": 0.8737,
             "model_votes": [
               "frequency",
               "monte_carlo"
@@ -1229,7 +1228,7 @@
           },
           {
             "number": "805",
-            "score": 0.6447,
+            "score": 0.6428,
             "model_votes": [
               "markov"
             ],
@@ -1247,7 +1246,7 @@
           },
           {
             "number": "905",
-            "score": 0.6447,
+            "score": 0.6428,
             "model_votes": [
               "markov"
             ],
@@ -1265,7 +1264,7 @@
           },
           {
             "number": "815",
-            "score": 0.5641,
+            "score": 0.5625,
             "model_votes": [
               "markov"
             ],
@@ -1283,7 +1282,7 @@
           },
           {
             "number": "885",
-            "score": 0.5641,
+            "score": 0.5625,
             "model_votes": [
               "markov"
             ],
@@ -1301,7 +1300,7 @@
           },
           {
             "number": "985",
-            "score": 0.5641,
+            "score": 0.5625,
             "model_votes": [
               "markov"
             ],
@@ -1319,7 +1318,7 @@
           },
           {
             "number": "605",
-            "score": 0.5588,
+            "score": 0.5571,
             "model_votes": [
               "markov"
             ],
@@ -1337,7 +1336,7 @@
           },
           {
             "number": "801",
-            "score": 0.5373,
+            "score": 0.5357,
             "model_votes": [
               "markov"
             ],
@@ -1355,7 +1354,7 @@
           },
           {
             "number": "804",
-            "score": 0.5373,
+            "score": 0.5357,
             "model_votes": [
               "markov"
             ],
@@ -1378,7 +1377,7 @@
           "markov": 0.271,
           "arima": 0.083,
           "prophet": 0.08,
-          "lstm": 0.083,
+          "lstm": 0.104,
           "monte_carlo": 0.083
         },
         "positional_breakdown": [
@@ -1396,7 +1395,7 @@
               },
               {
                 "digit": "6",
-                "probability": 11.8
+                "probability": 11.7
               }
             ]
           },
@@ -1414,7 +1413,7 @@
               },
               {
                 "digit": "0",
-                "probability": 11.0
+                "probability": 10.8
               }
             ]
           },
@@ -1423,15 +1422,15 @@
             "position_name": "หลักหน่วย",
             "top_digits": [
               {
-                "digit": "5",
+                "digit": "6",
                 "probability": 11.5
               },
               {
-                "digit": "6",
+                "digit": "5",
                 "probability": 11.4
               },
               {
-                "digit": "9",
+                "digit": "1",
                 "probability": 11.1
               }
             ]
@@ -1822,47 +1821,47 @@
         "lstm": {
           "top10": [
             {
-              "number": "215",
-              "score": 0.1449
+              "number": "061",
+              "score": 0.1562
             },
             {
-              "number": "215",
-              "score": 0.1449
+              "number": "061",
+              "score": 0.1562
             },
             {
-              "number": "215",
-              "score": 0.1449
+              "number": "061",
+              "score": 0.1562
             },
             {
-              "number": "215",
-              "score": 0.1449
+              "number": "061",
+              "score": 0.1562
             },
             {
-              "number": "778",
-              "score": 0.1275
+              "number": "916",
+              "score": 0.1351
             },
             {
-              "number": "778",
-              "score": 0.1275
+              "number": "916",
+              "score": 0.1351
             },
             {
-              "number": "778",
-              "score": 0.1275
+              "number": "916",
+              "score": 0.1351
             },
             {
-              "number": "361",
-              "score": 0.1145
+              "number": "572",
+              "score": 0.1276
             },
             {
-              "number": "361",
-              "score": 0.1145
+              "number": "572",
+              "score": 0.1276
             },
             {
-              "number": "361",
-              "score": 0.1145
+              "number": "572",
+              "score": 0.1276
             }
           ],
-          "weight": 0.083
+          "weight": 0.104
         },
         "monte_carlo": {
           "top10": [
@@ -1874,14 +1873,8 @@
             },
             {
               "number": "713",
-              "score": 0.9619,
-              "sim_hits": 101,
-              "percentage": 0.2
-            },
-            {
-              "number": "023",
-              "score": 0.9429,
-              "sim_hits": 99,
+              "score": 0.9714,
+              "sim_hits": 102,
               "percentage": 0.2
             },
             {
@@ -1891,15 +1884,21 @@
               "percentage": 0.19
             },
             {
+              "number": "023",
+              "score": 0.9143,
+              "sim_hits": 96,
+              "percentage": 0.19
+            },
+            {
               "number": "920",
-              "score": 0.8762,
-              "sim_hits": 92,
-              "percentage": 0.18
+              "score": 0.8857,
+              "sim_hits": 93,
+              "percentage": 0.19
             },
             {
               "number": "413",
-              "score": 0.8667,
-              "sim_hits": 91,
+              "score": 0.8571,
+              "sim_hits": 90,
               "percentage": 0.18
             },
             {
@@ -1909,21 +1908,21 @@
               "percentage": 0.17
             },
             {
-              "number": "013",
-              "score": 0.8095,
-              "sim_hits": 85,
+              "number": "018",
+              "score": 0.819,
+              "sim_hits": 86,
               "percentage": 0.17
             },
             {
-              "number": "018",
+              "number": "420",
               "score": 0.8095,
               "sim_hits": 85,
               "percentage": 0.17
             },
             {
               "number": "012",
-              "score": 0.8,
-              "sim_hits": 84,
+              "score": 0.8095,
+              "sim_hits": 85,
               "percentage": 0.17
             }
           ],
@@ -1953,7 +1952,7 @@
           },
           {
             "number": "723",
-            "score": 0.9725,
+            "score": 0.9685,
             "model_votes": [
               "markov",
               "monte_carlo"
@@ -1972,7 +1971,7 @@
           },
           {
             "number": "023",
-            "score": 0.9473,
+            "score": 0.9308,
             "model_votes": [
               "markov",
               "monte_carlo"
@@ -1991,10 +1990,9 @@
           },
           {
             "number": "013",
-            "score": 0.9328,
+            "score": 0.5735,
             "model_votes": [
-              "markov",
-              "monte_carlo"
+              "markov"
             ],
             "feature_breakdown": {
               "digit_sum": 4,
@@ -2010,7 +2008,7 @@
           },
           {
             "number": "016",
-            "score": 0.5279,
+            "score": 0.5257,
             "model_votes": [
               "markov"
             ],
@@ -2028,7 +2026,7 @@
           },
           {
             "number": "716",
-            "score": 0.5279,
+            "score": 0.5257,
             "model_votes": [
               "markov"
             ],
@@ -2046,7 +2044,7 @@
           },
           {
             "number": "026",
-            "score": 0.4873,
+            "score": 0.4853,
             "model_votes": [
               "markov"
             ],
@@ -2064,7 +2062,7 @@
           },
           {
             "number": "063",
-            "score": 0.4873,
+            "score": 0.4853,
             "model_votes": [
               "markov"
             ],
@@ -2082,7 +2080,7 @@
           },
           {
             "number": "726",
-            "score": 0.4873,
+            "score": 0.4853,
             "model_votes": [
               "markov"
             ],
@@ -2100,7 +2098,7 @@
           },
           {
             "number": "763",
-            "score": 0.4873,
+            "score": 0.4853,
             "model_votes": [
               "markov"
             ],
@@ -2123,7 +2121,7 @@
           "markov": 0.271,
           "arima": 0.083,
           "prophet": 0.08,
-          "lstm": 0.083,
+          "lstm": 0.104,
           "monte_carlo": 0.083
         },
         "positional_breakdown": [
@@ -2137,11 +2135,11 @@
               },
               {
                 "digit": "0",
-                "probability": 12.1
+                "probability": 12.0
               },
               {
                 "digit": "7",
-                "probability": 12.0
+                "probability": 11.9
               }
             ]
           },
@@ -2173,7 +2171,7 @@
               },
               {
                 "digit": "6",
-                "probability": 11.2
+                "probability": 11.1
               },
               {
                 "digit": "4",

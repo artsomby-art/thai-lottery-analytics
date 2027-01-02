@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17",
-  "next_draw_date": "2027-01-17",
+  "generated_at": "2027-01-02",
+  "next_draw_date": "2027-01-16",
   "prize_types": {
     "last_two": {
       "models": {
@@ -15,281 +15,281 @@
                 "high_low": "1:1",
                 "unique_digits": 2,
                 "span": 1,
-                "gap_draws": 95,
+                "gap_draws": 96,
                 "hazard_score": 0.99,
-                "flow_signal": "ไหลจาก 3 ตัวท้าย",
-                "pattern_label": "แต้ม 9 | คู่:คี่ 1:1 | ไหลจาก 3 ตัวท้าย"
+                "flow_signal": "ไหลจาก 3 ตัวหน้า",
+                "pattern_label": "แต้ม 9 | คู่:คี่ 1:1 | ไหลจาก 3 ตัวหน้า"
+              }
+            },
+            {
+              "number": "36",
+              "score": 0.9381,
+              "feature_breakdown": {
+                "digit_sum": 9,
+                "even_odd": "1:1",
+                "high_low": "1:1",
+                "unique_digits": 2,
+                "span": 3,
+                "gap_draws": 51,
+                "hazard_score": 0.89,
+                "flow_signal": "ไหลจากท้ายรางวัลที่ 1",
+                "pattern_label": "แต้ม 9 | คู่:คี่ 1:1 | ไหลจากท้ายรางวัลที่ 1"
+              }
+            },
+            {
+              "number": "63",
+              "score": 0.9305,
+              "feature_breakdown": {
+                "digit_sum": 9,
+                "even_odd": "1:1",
+                "high_low": "1:1",
+                "unique_digits": 2,
+                "span": 3,
+                "gap_draws": 153,
+                "hazard_score": 1.12,
+                "flow_signal": "ไหลจากท้ายรางวัลที่ 1",
+                "pattern_label": "แต้ม 9 | คู่:คี่ 1:1 | ไหลจากท้ายรางวัลที่ 1"
               }
             },
             {
               "number": "54",
-              "score": 0.9876,
+              "score": 0.8588,
               "feature_breakdown": {
                 "digit_sum": 9,
                 "even_odd": "1:1",
                 "high_low": "1:1",
                 "unique_digits": 2,
                 "span": 1,
-                "gap_draws": 40,
+                "gap_draws": 41,
                 "hazard_score": 0.87,
-                "flow_signal": "ไหลจาก 3 ตัวท้าย",
-                "pattern_label": "แต้ม 9 | คู่:คี่ 1:1 | ไหลจาก 3 ตัวท้าย"
-              }
-            },
-            {
-              "number": "36",
-              "score": 0.9857,
-              "feature_breakdown": {
-                "digit_sum": 9,
-                "even_odd": "1:1",
-                "high_low": "1:1",
-                "unique_digits": 2,
-                "span": 3,
-                "gap_draws": 50,
-                "hazard_score": 0.88,
-                "flow_signal": "ไหลจาก 3 ตัวหน้า",
-                "pattern_label": "แต้ม 9 | คู่:คี่ 1:1 | ไหลจาก 3 ตัวหน้า"
-              }
-            },
-            {
-              "number": "63",
-              "score": 0.9614,
-              "feature_breakdown": {
-                "digit_sum": 9,
-                "even_odd": "1:1",
-                "high_low": "1:1",
-                "unique_digits": 2,
-                "span": 3,
-                "gap_draws": 152,
-                "hazard_score": 1.12,
-                "flow_signal": "ไหลจาก 3 ตัวหน้า",
-                "pattern_label": "แต้ม 9 | คู่:คี่ 1:1 | ไหลจาก 3 ตัวหน้า"
-              }
-            },
-            {
-              "number": "72",
-              "score": 0.8981,
-              "feature_breakdown": {
-                "digit_sum": 9,
-                "even_odd": "1:1",
-                "high_low": "1:1",
-                "unique_digits": 2,
-                "span": 5,
-                "gap_draws": 218,
-                "hazard_score": 1.21,
                 "flow_signal": "ไหลจาก 3 ตัวหน้า",
                 "pattern_label": "แต้ม 9 | คู่:คี่ 1:1 | ไหลจาก 3 ตัวหน้า"
               }
             },
             {
               "number": "74",
-              "score": 0.8082,
+              "score": 0.7963,
               "feature_breakdown": {
                 "digit_sum": 11,
                 "even_odd": "1:1",
                 "high_low": "1:1",
                 "unique_digits": 2,
                 "span": 3,
-                "gap_draws": 81,
-                "hazard_score": 0.95,
-                "flow_signal": "ไหลจาก 3 ตัวท้าย",
-                "pattern_label": "แต้ม 11 | คู่:คี่ 1:1 | ไหลจาก 3 ตัวท้าย"
+                "gap_draws": 82,
+                "hazard_score": 0.96,
+                "flow_signal": "ไหลจาก 3 ตัวหน้า",
+                "pattern_label": "แต้ม 11 | คู่:คี่ 1:1 | ไหลจาก 3 ตัวหน้า"
               }
             },
             {
-              "number": "52",
-              "score": 0.7283,
+              "number": "25",
+              "score": 0.7097,
               "feature_breakdown": {
                 "digit_sum": 7,
                 "even_odd": "1:1",
                 "high_low": "1:1",
                 "unique_digits": 2,
                 "span": 3,
-                "gap_draws": 57,
-                "hazard_score": 0.9,
-                "flow_signal": "ไหลจาก 3 ตัวหน้า",
-                "pattern_label": "แต้ม 7 | คู่:คี่ 1:1 | ไหลจาก 3 ตัวหน้า"
+                "gap_draws": 38,
+                "hazard_score": 0.86,
+                "flow_signal": "ไหลจาก 2 ตัวล่าง",
+                "pattern_label": "แต้ม 7 | คู่:คี่ 1:1 | ไหลจาก 2 ตัวล่าง"
               }
             },
             {
-              "number": "27",
-              "score": 0.7163,
+              "number": "72",
+              "score": 0.7045,
               "feature_breakdown": {
                 "digit_sum": 9,
                 "even_odd": "1:1",
                 "high_low": "1:1",
                 "unique_digits": 2,
                 "span": 5,
-                "gap_draws": 51,
-                "hazard_score": 0.89,
-                "flow_signal": "ไหลจาก 3 ตัวหน้า",
-                "pattern_label": "แต้ม 9 | คู่:คี่ 1:1 | ไหลจาก 3 ตัวหน้า"
+                "gap_draws": 219,
+                "hazard_score": 1.21,
+                "flow_signal": "ไหลจาก 3 ตัวท้าย",
+                "pattern_label": "แต้ม 9 | คู่:คี่ 1:1 | ไหลจาก 3 ตัวท้าย"
               }
             },
             {
-              "number": "25",
-              "score": 0.702,
+              "number": "27",
+              "score": 0.6761,
               "feature_breakdown": {
-                "digit_sum": 7,
+                "digit_sum": 9,
+                "even_odd": "1:1",
+                "high_low": "1:1",
+                "unique_digits": 2,
+                "span": 5,
+                "gap_draws": 52,
+                "hazard_score": 0.89,
+                "flow_signal": "ไหลจาก 3 ตัวท้าย",
+                "pattern_label": "แต้ม 9 | คู่:คี่ 1:1 | ไหลจาก 3 ตัวท้าย"
+              }
+            },
+            {
+              "number": "65",
+              "score": 0.6644,
+              "feature_breakdown": {
+                "digit_sum": 11,
+                "even_odd": "1:1",
+                "high_low": "2:0",
+                "unique_digits": 2,
+                "span": 1,
+                "gap_draws": 284,
+                "hazard_score": 1.24,
+                "flow_signal": "ไหลจาก 2 ตัวล่าง",
+                "pattern_label": "แต้ม 11 | คู่:คี่ 1:1 | ไหลจาก 2 ตัวล่าง"
+              }
+            },
+            {
+              "number": "47",
+              "score": 0.656,
+              "feature_breakdown": {
+                "digit_sum": 11,
                 "even_odd": "1:1",
                 "high_low": "1:1",
                 "unique_digits": 2,
                 "span": 3,
-                "gap_draws": 37,
-                "hazard_score": 0.86,
+                "gap_draws": 18,
+                "hazard_score": 0.83,
                 "flow_signal": "ไหลจาก 3 ตัวหน้า",
-                "pattern_label": "แต้ม 7 | คู่:คี่ 1:1 | ไหลจาก 3 ตัวหน้า"
-              }
-            },
-            {
-              "number": "34",
-              "score": 0.6948,
-              "feature_breakdown": {
-                "digit_sum": 7,
-                "even_odd": "1:1",
-                "high_low": "0:2",
-                "unique_digits": 2,
-                "span": 1,
-                "gap_draws": 129,
-                "hazard_score": 1.07,
-                "flow_signal": "ไหลจาก 3 ตัวท้าย",
-                "pattern_label": "แต้ม 7 | คู่:คี่ 1:1 | ไหลจาก 3 ตัวท้าย"
+                "pattern_label": "แต้ม 11 | คู่:คี่ 1:1 | ไหลจาก 3 ตัวหน้า"
               }
             }
           ],
-          "weight": 0.146
+          "weight": 0.125
         },
         "frequency": {
           "top10": [
             {
               "number": "76",
-              "score": 1.3218
+              "score": 1.32
             },
             {
               "number": "71",
-              "score": 1.235
+              "score": 1.2333
             },
             {
               "number": "78",
-              "score": 1.235
+              "score": 1.2333
             },
             {
               "number": "73",
-              "score": 1.2283
-            },
-            {
-              "number": "66",
-              "score": 1.1749
+              "score": 1.2267
             },
             {
               "number": "72",
-              "score": 1.1749
+              "score": 1.18
+            },
+            {
+              "number": "66",
+              "score": 1.1733
             },
             {
               "number": "26",
-              "score": 1.1482
+              "score": 1.1467
             },
             {
               "number": "46",
-              "score": 1.1482
+              "score": 1.1467
             },
             {
               "number": "79",
-              "score": 1.1482
+              "score": 1.1467
             },
             {
               "number": "70",
-              "score": 1.1415
+              "score": 1.14
             }
           ],
-          "weight": 0.146
+          "weight": 0.125
         },
         "markov": {
           "top10": [
             {
+              "number": "01",
+              "score": 1.0
+            },
+            {
+              "number": "14",
+              "score": 1.0
+            },
+            {
+              "number": "34",
+              "score": 1.0
+            },
+            {
+              "number": "47",
+              "score": 1.0
+            },
+            {
+              "number": "71",
+              "score": 1.0
+            },
+            {
               "number": "00",
-              "score": 1.0
+              "score": 0.5
             },
             {
-              "number": "19",
-              "score": 1.0
+              "number": "02",
+              "score": 0.5
             },
             {
-              "number": "21",
-              "score": 1.0
+              "number": "03",
+              "score": 0.5
             },
             {
-              "number": "28",
-              "score": 1.0
+              "number": "04",
+              "score": 0.5
             },
             {
-              "number": "33",
-              "score": 1.0
-            },
-            {
-              "number": "56",
-              "score": 1.0
-            },
-            {
-              "number": "65",
-              "score": 1.0
-            },
-            {
-              "number": "70",
-              "score": 1.0
-            },
-            {
-              "number": "82",
-              "score": 1.0
-            },
-            {
-              "number": "84",
-              "score": 1.0
+              "number": "05",
+              "score": 0.5
             }
           ],
-          "weight": 0.271
+          "weight": 0.292
         },
         "arima": {
           "top10": [
             {
               "number": "71",
-              "score": 0.023252
-            },
-            {
-              "number": "11",
-              "score": 0.020839
+              "score": 0.022672
             },
             {
               "number": "91",
-              "score": 0.020383
+              "score": 0.019813
             },
             {
               "number": "31",
-              "score": 0.019535
+              "score": 0.019026
+            },
+            {
+              "number": "11",
+              "score": 0.018772
             },
             {
               "number": "76",
-              "score": 0.016654
+              "score": 0.016117
+            },
+            {
+              "number": "41",
+              "score": 0.016069
             },
             {
               "number": "01",
-              "score": 0.016491
+              "score": 0.016028
             },
             {
               "number": "73",
-              "score": 0.016222
+              "score": 0.015618
             },
             {
               "number": "51",
-              "score": 0.015289
-            },
-            {
-              "number": "16",
-              "score": 0.014925
+              "score": 0.01521
             },
             {
               "number": "96",
-              "score": 0.014598
+              "score": 0.014085
             }
           ],
           "weight": 0.083
@@ -297,44 +297,44 @@
         "prophet": {
           "top10": [
             {
+              "number": "23",
+              "score": 0.062084
+            },
+            {
+              "number": "21",
+              "score": 0.047753
+            },
+            {
               "number": "03",
-              "score": 0.043903
+              "score": 0.029849
             },
             {
-              "number": "06",
-              "score": 0.035118
+              "number": "53",
+              "score": 0.028532
             },
             {
-              "number": "02",
-              "score": 0.030424
-            },
-            {
-              "number": "13",
-              "score": 0.026277
-            },
-            {
-              "number": "00",
-              "score": 0.02599
-            },
-            {
-              "number": "07",
-              "score": 0.021363
-            },
-            {
-              "number": "16",
-              "score": 0.021019
-            },
-            {
-              "number": "04",
-              "score": 0.020794
-            },
-            {
-              "number": "73",
-              "score": 0.020356
+              "number": "22",
+              "score": 0.026639
             },
             {
               "number": "83",
-              "score": 0.020305
+              "score": 0.025961
+            },
+            {
+              "number": "25",
+              "score": 0.025802
+            },
+            {
+              "number": "20",
+              "score": 0.024773
+            },
+            {
+              "number": "43",
+              "score": 0.02437
+            },
+            {
+              "number": "13",
+              "score": 0.02316
             }
           ],
           "weight": 0.08
@@ -342,203 +342,122 @@
         "lstm": {
           "top10": [
             {
-              "number": "86",
+              "number": "56",
               "score": 1.0
             },
             {
-              "number": "83",
-              "score": 0.971
+              "number": "51",
+              "score": 0.886
+            },
+            {
+              "number": "58",
+              "score": 0.6889
+            },
+            {
+              "number": "59",
+              "score": 0.6337
+            },
+            {
+              "number": "86",
+              "score": 0.6288
+            },
+            {
+              "number": "53",
+              "score": 0.6122
+            },
+            {
+              "number": "81",
+              "score": 0.5571
+            },
+            {
+              "number": "52",
+              "score": 0.5407
             },
             {
               "number": "06",
-              "score": 0.8917
+              "score": 0.5359
             },
             {
-              "number": "76",
-              "score": 0.8881
-            },
-            {
-              "number": "66",
-              "score": 0.8756
-            },
-            {
-              "number": "88",
-              "score": 0.8682
-            },
-            {
-              "number": "03",
-              "score": 0.8659
-            },
-            {
-              "number": "73",
-              "score": 0.8624
-            },
-            {
-              "number": "26",
-              "score": 0.855
-            },
-            {
-              "number": "63",
-              "score": 0.8503
+              "number": "57",
+              "score": 0.5235
             }
           ],
-          "weight": 0.146
+          "weight": 0.104
         },
         "monte_carlo": {
           "top10": [
             {
-              "number": "71",
+              "number": "11",
               "score": 1.0,
-              "sim_hits": 865,
-              "percentage": 1.73
+              "sim_hits": 980,
+              "percentage": 1.96
             },
             {
-              "number": "31",
-              "score": 0.9214,
-              "sim_hits": 797,
-              "percentage": 1.59
-            },
-            {
-              "number": "70",
-              "score": 0.8277,
-              "sim_hits": 716,
-              "percentage": 1.43
-            },
-            {
-              "number": "73",
-              "score": 0.8092,
-              "sim_hits": 700,
-              "percentage": 1.4
-            },
-            {
-              "number": "33",
-              "score": 0.7954,
-              "sim_hits": 688,
-              "percentage": 1.38
-            },
-            {
-              "number": "30",
-              "score": 0.7572,
-              "sim_hits": 655,
-              "percentage": 1.31
+              "number": "71",
+              "score": 0.9582,
+              "sim_hits": 939,
+              "percentage": 1.88
             },
             {
               "number": "01",
-              "score": 0.7434,
-              "sim_hits": 643,
-              "percentage": 1.29
+              "score": 0.8786,
+              "sim_hits": 861,
+              "percentage": 1.72
             },
             {
-              "number": "81",
-              "score": 0.741,
-              "sim_hits": 641,
-              "percentage": 1.28
+              "number": "31",
+              "score": 0.8051,
+              "sim_hits": 789,
+              "percentage": 1.58
+            },
+            {
+              "number": "91",
+              "score": 0.802,
+              "sim_hits": 786,
+              "percentage": 1.57
+            },
+            {
+              "number": "16",
+              "score": 0.7765,
+              "sim_hits": 761,
+              "percentage": 1.52
+            },
+            {
+              "number": "19",
+              "score": 0.7714,
+              "sim_hits": 756,
+              "percentage": 1.51
             },
             {
               "number": "76",
-              "score": 0.7329,
-              "sim_hits": 634,
-              "percentage": 1.27
+              "score": 0.7367,
+              "sim_hits": 722,
+              "percentage": 1.44
+            },
+            {
+              "number": "61",
+              "score": 0.7214,
+              "sim_hits": 707,
+              "percentage": 1.41
             },
             {
               "number": "51",
-              "score": 0.7237,
-              "sim_hits": 626,
-              "percentage": 1.25
+              "score": 0.7031,
+              "sim_hits": 689,
+              "percentage": 1.38
             }
           ],
-          "weight": 0.083
+          "weight": 0.08
         }
       },
       "ensemble": {
         "top10": [
           {
-            "number": "70",
+            "number": "71",
             "score": 1.0,
             "model_votes": [
               "frequency",
               "markov",
-              "monte_carlo"
-            ],
-            "feature_breakdown": {
-              "digit_sum": 7,
-              "even_odd": "1:1",
-              "high_low": "1:1",
-              "unique_digits": 2,
-              "span": 7,
-              "gap_draws": 5,
-              "hazard_score": 1.0,
-              "flow_signal": "ไหลจาก 3 ตัวท้าย",
-              "pattern_label": "แต้ม 7 | คู่:คี่ 1:1 | ไหลจาก 3 ตัวท้าย"
-            }
-          },
-          {
-            "number": "73",
-            "score": 0.7813,
-            "model_votes": [
-              "frequency",
-              "arima",
-              "prophet",
-              "lstm",
-              "monte_carlo"
-            ],
-            "feature_breakdown": {
-              "digit_sum": 10,
-              "even_odd": "0:2",
-              "high_low": "1:1",
-              "unique_digits": 2,
-              "span": 4,
-              "gap_draws": 98,
-              "hazard_score": 1.0,
-              "flow_signal": "ไหลจาก 3 ตัวท้าย",
-              "pattern_label": "แต้ม 10 | คู่:คี่ 0:2 | ไหลจาก 3 ตัวท้าย"
-            }
-          },
-          {
-            "number": "76",
-            "score": 0.7813,
-            "model_votes": [
-              "frequency",
-              "arima",
-              "lstm",
-              "monte_carlo"
-            ],
-            "feature_breakdown": {
-              "digit_sum": 13,
-              "even_odd": "1:1",
-              "high_low": "2:0",
-              "unique_digits": 2,
-              "span": 1,
-              "gap_draws": 47,
-              "hazard_score": 1.0,
-              "flow_signal": "ไหลจาก 3 ตัวท้าย",
-              "pattern_label": "แต้ม 13 | คู่:คี่ 1:1 | ไหลจาก 3 ตัวท้าย"
-            }
-          },
-          {
-            "number": "33",
-            "score": 0.7155,
-            "model_votes": [
-              "markov",
-              "monte_carlo"
-            ],
-            "feature_breakdown": {
-              "digit_sum": 6,
-              "even_odd": "0:2",
-              "high_low": "0:2",
-              "unique_digits": 1,
-              "span": 0,
-              "gap_draws": 164,
-              "hazard_score": 1.0,
-              "flow_signal": "ไหลจาก 3 ตัวท้าย",
-              "pattern_label": "แต้ม 6 | คู่:คี่ 0:2 | ไหลจาก 3 ตัวท้าย"
-            }
-          },
-          {
-            "number": "71",
-            "score": 0.6395,
-            "model_votes": [
-              "frequency",
               "arima",
               "monte_carlo"
             ],
@@ -548,15 +467,110 @@
               "high_low": "1:1",
               "unique_digits": 2,
               "span": 6,
-              "gap_draws": 10,
+              "gap_draws": 11,
               "hazard_score": 1.0,
               "flow_signal": "ไหลจาก 3 ตัวท้าย",
               "pattern_label": "แต้ม 8 | คู่:คี่ 0:2 | ไหลจาก 3 ตัวท้าย"
             }
           },
           {
+            "number": "01",
+            "score": 0.7333,
+            "model_votes": [
+              "markov",
+              "arima",
+              "monte_carlo"
+            ],
+            "feature_breakdown": {
+              "digit_sum": 1,
+              "even_odd": "1:1",
+              "high_low": "0:2",
+              "unique_digits": 2,
+              "span": 1,
+              "gap_draws": 1,
+              "hazard_score": 1.0,
+              "flow_signal": "ไหลจาก 3 ตัวท้าย",
+              "pattern_label": "แต้ม 1 | คู่:คี่ 1:1 | ไหลจาก 3 ตัวท้าย"
+            }
+          },
+          {
+            "number": "47",
+            "score": 0.5847,
+            "model_votes": [
+              "feature_pattern",
+              "markov"
+            ],
+            "feature_breakdown": {
+              "digit_sum": 11,
+              "even_odd": "1:1",
+              "high_low": "1:1",
+              "unique_digits": 2,
+              "span": 3,
+              "gap_draws": 18,
+              "hazard_score": 0.83,
+              "flow_signal": "ไหลจาก 3 ตัวหน้า",
+              "pattern_label": "แต้ม 11 | คู่:คี่ 1:1 | ไหลจาก 3 ตัวหน้า"
+            }
+          },
+          {
+            "number": "76",
+            "score": 0.4904,
+            "model_votes": [
+              "frequency",
+              "arima",
+              "monte_carlo"
+            ],
+            "feature_breakdown": {
+              "digit_sum": 13,
+              "even_odd": "1:1",
+              "high_low": "2:0",
+              "unique_digits": 2,
+              "span": 1,
+              "gap_draws": 48,
+              "hazard_score": 1.0,
+              "flow_signal": "ไหลจาก 3 ตัวท้าย",
+              "pattern_label": "แต้ม 13 | คู่:คี่ 1:1 | ไหลจาก 3 ตัวท้าย"
+            }
+          },
+          {
+            "number": "14",
+            "score": 0.4565,
+            "model_votes": [
+              "markov"
+            ],
+            "feature_breakdown": {
+              "digit_sum": 5,
+              "even_odd": "1:1",
+              "high_low": "0:2",
+              "unique_digits": 2,
+              "span": 3,
+              "gap_draws": 194,
+              "hazard_score": 1.0,
+              "flow_signal": "ไหลจาก 3 ตัวท้าย",
+              "pattern_label": "แต้ม 5 | คู่:คี่ 1:1 | ไหลจาก 3 ตัวท้าย"
+            }
+          },
+          {
+            "number": "34",
+            "score": 0.4565,
+            "model_votes": [
+              "markov"
+            ],
+            "feature_breakdown": {
+              "digit_sum": 7,
+              "even_odd": "1:1",
+              "high_low": "0:2",
+              "unique_digits": 2,
+              "span": 1,
+              "gap_draws": 130,
+              "hazard_score": 1.0,
+              "flow_signal": "ไหลจาก 3 ตัวหน้า",
+              "pattern_label": "แต้ม 7 | คู่:คี่ 1:1 | ไหลจาก 3 ตัวหน้า"
+            }
+          },
+          {
             "number": "72",
-            "score": 0.4966,
+            "score": 0.3682,
             "model_votes": [
               "feature_pattern",
               "frequency"
@@ -567,96 +581,79 @@
               "high_low": "1:1",
               "unique_digits": 2,
               "span": 5,
-              "gap_draws": 218,
+              "gap_draws": 219,
               "hazard_score": 1.21,
-              "flow_signal": "ไหลจาก 3 ตัวหน้า",
-              "pattern_label": "แต้ม 9 | คู่:คี่ 1:1 | ไหลจาก 3 ตัวหน้า"
-            }
-          },
-          {
-            "number": "66",
-            "score": 0.4913,
-            "model_votes": [
-              "frequency",
-              "lstm"
-            ],
-            "feature_breakdown": {
-              "digit_sum": 12,
-              "even_odd": "2:0",
-              "high_low": "2:0",
-              "unique_digits": 1,
-              "span": 0,
-              "gap_draws": 100,
-              "hazard_score": 1.0,
-              "flow_signal": "ไหลจาก 3 ตัวหน้า",
-              "pattern_label": "แต้ม 12 | คู่:คี่ 2:0 | ไหลจาก 3 ตัวหน้า"
-            }
-          },
-          {
-            "number": "26",
-            "score": 0.4799,
-            "model_votes": [
-              "frequency",
-              "lstm"
-            ],
-            "feature_breakdown": {
-              "digit_sum": 8,
-              "even_odd": "2:0",
-              "high_low": "1:1",
-              "unique_digits": 2,
-              "span": 4,
-              "gap_draws": 97,
-              "hazard_score": 1.0,
-              "flow_signal": "ไหลจาก 3 ตัวหน้า",
-              "pattern_label": "แต้ม 8 | คู่:คี่ 2:0 | ไหลจาก 3 ตัวหน้า"
-            }
-          },
-          {
-            "number": "00",
-            "score": 0.4481,
-            "model_votes": [
-              "markov",
-              "prophet"
-            ],
-            "feature_breakdown": {
-              "digit_sum": 0,
-              "even_odd": "2:0",
-              "high_low": "0:2",
-              "unique_digits": 1,
-              "span": 0,
-              "gap_draws": 42,
-              "hazard_score": 1.0,
               "flow_signal": "ไหลจาก 3 ตัวท้าย",
-              "pattern_label": "แต้ม 0 | คู่:คี่ 2:0 | ไหลจาก 3 ตัวท้าย"
+              "pattern_label": "แต้ม 9 | คู่:คี่ 1:1 | ไหลจาก 3 ตัวท้าย"
             }
           },
           {
-            "number": "19",
-            "score": 0.4447,
+            "number": "51",
+            "score": 0.3658,
             "model_votes": [
-              "markov"
+              "arima",
+              "lstm",
+              "monte_carlo"
             ],
             "feature_breakdown": {
-              "digit_sum": 10,
+              "digit_sum": 6,
               "even_odd": "0:2",
               "high_low": "1:1",
               "unique_digits": 2,
-              "span": 8,
-              "gap_draws": 295,
+              "span": 4,
+              "gap_draws": 184,
               "hazard_score": 1.0,
-              "flow_signal": "ไหลจาก 2 ตัวล่าง",
-              "pattern_label": "แต้ม 10 | คู่:คี่ 0:2 | ไหลจาก 2 ตัวล่าง"
+              "flow_signal": "ไหลจาก 3 ตัวท้าย",
+              "pattern_label": "แต้ม 6 | คู่:คี่ 0:2 | ไหลจาก 3 ตัวท้าย"
+            }
+          },
+          {
+            "number": "11",
+            "score": 0.3151,
+            "model_votes": [
+              "arima",
+              "monte_carlo"
+            ],
+            "feature_breakdown": {
+              "digit_sum": 2,
+              "even_odd": "0:2",
+              "high_low": "0:2",
+              "unique_digits": 1,
+              "span": 0,
+              "gap_draws": 66,
+              "hazard_score": 1.0,
+              "flow_signal": "ไหลจาก 3 ตัวท้าย",
+              "pattern_label": "แต้ม 2 | คู่:คี่ 0:2 | ไหลจาก 3 ตัวท้าย"
+            }
+          },
+          {
+            "number": "31",
+            "score": 0.2542,
+            "model_votes": [
+              "arima",
+              "monte_carlo"
+            ],
+            "feature_breakdown": {
+              "digit_sum": 4,
+              "even_odd": "0:2",
+              "high_low": "0:2",
+              "unique_digits": 2,
+              "span": 2,
+              "gap_draws": 53,
+              "hazard_score": 1.0,
+              "flow_signal": "ไหลจาก 3 ตัวท้าย",
+              "pattern_label": "แต้ม 4 | คู่:คี่ 0:2 | ไหลจาก 3 ตัวท้าย"
             }
           }
         ],
         "weights": {
-          "feature_pattern": 0.146,
-          "frequency": 0.146,
-          "markov": 0.271,
+          "feature_pattern": 0.125,
+          "frequency": 0.125,
+          "markov": 0.292,
           "arima": 0.083,
           "prophet": 0.08,
-          "lstm": 0.146,
-          "monte_carlo": 0.083
+          "lstm": 0.104,
+          "monte_carlo": 0.08
         },
         "positional_breakdown": [
           {
@@ -664,16 +661,16 @@
             "position_name": "หลักสิบ",
             "top_digits": [
               {
-                "digit": "7",
+                "digit": "1",
                 "probability": 12.7
               },
               {
-                "digit": "3",
-                "probability": 12.4
+                "digit": "7",
+                "probability": 12.1
               },
               {
-                "digit": "8",
-                "probability": 10.1
+                "digit": "0",
+                "probability": 10.9
               }
             ]
           },
@@ -683,15 +680,15 @@
             "top_digits": [
               {
                 "digit": "1",
-                "probability": 12.9
+                "probability": 15.2
               },
               {
-                "digit": "0",
-                "probability": 11.5
+                "digit": "6",
+                "probability": 12.1
               },
               {
-                "digit": "3",
-                "probability": 10.8
+                "digit": "9",
+                "probability": 11.7
               }
             ]
           }
@@ -734,7 +731,7 @@
             99,
             100,
             68,
-            66,
+            70,
             88
           ],
           "top_number": "45"
@@ -754,37 +751,52 @@
                 "high_low": "1:2",
                 "unique_digits": 3,
                 "span": 3,
-                "gap_draws": 749,
+                "gap_draws": 750,
                 "hazard_score": 1.12,
-                "flow_signal": "ไหลจาก 3 ตัวท้าย",
-                "pattern_label": "แต้ม 13 | คู่:คี่ 2:1 | ไหลจาก 3 ตัวท้าย"
+                "flow_signal": "ไหลจาก 3 ตัวหน้า",
+                "pattern_label": "แต้ม 13 | คู่:คี่ 2:1 | ไหลจาก 3 ตัวหน้า"
               }
             },
             {
               "number": "734",
-              "score": 0.9291,
+              "score": 0.9496,
               "feature_breakdown": {
                 "digit_sum": 14,
                 "even_odd": "1:2",
                 "high_low": "1:2",
                 "unique_digits": 3,
                 "span": 4,
-                "gap_draws": 749,
+                "gap_draws": 750,
                 "hazard_score": 1.12,
+                "flow_signal": "ไหลจาก 3 ตัวหน้า",
+                "pattern_label": "แต้ม 14 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวหน้า"
+              }
+            },
+            {
+              "number": "921",
+              "score": 0.8967,
+              "feature_breakdown": {
+                "digit_sum": 12,
+                "even_odd": "1:2",
+                "high_low": "1:2",
+                "unique_digits": 3,
+                "span": 8,
+                "gap_draws": 650,
+                "hazard_score": 1.07,
                 "flow_signal": "ไหลจาก 3 ตัวท้าย",
-                "pattern_label": "แต้ม 14 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวท้าย"
+                "pattern_label": "แต้ม 12 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวท้าย"
               }
             },
             {
               "number": "625",
-              "score": 0.8681,
+              "score": 0.8878,
               "feature_breakdown": {
                 "digit_sum": 13,
                 "even_odd": "2:1",
                 "high_low": "2:1",
                 "unique_digits": 3,
                 "span": 4,
-                "gap_draws": 749,
+                "gap_draws": 750,
                 "hazard_score": 1.12,
                 "flow_signal": "ไหลจาก 3 ตัวหน้า",
                 "pattern_label": "แต้ม 13 | คู่:คี่ 2:1 | ไหลจาก 3 ตัวหน้า"
@@ -792,243 +804,228 @@
             },
             {
               "number": "631",
-              "score": 0.8673,
+              "score": 0.8775,
               "feature_breakdown": {
                 "digit_sum": 10,
                 "even_odd": "1:2",
                 "high_low": "1:2",
                 "unique_digits": 3,
                 "span": 5,
-                "gap_draws": 532,
+                "gap_draws": 533,
                 "hazard_score": 1.02,
-                "flow_signal": "ไหลจาก 3 ตัวหน้า",
-                "pattern_label": "แต้ม 10 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวหน้า"
-              }
-            },
-            {
-              "number": "560",
-              "score": 0.8614,
-              "feature_breakdown": {
-                "digit_sum": 11,
-                "even_odd": "2:1",
-                "high_low": "2:1",
-                "unique_digits": 3,
-                "span": 6,
-                "gap_draws": 749,
-                "hazard_score": 1.12,
-                "flow_signal": "ไหลจาก 3 ตัวหน้า",
-                "pattern_label": "แต้ม 11 | คู่:คี่ 2:1 | ไหลจาก 3 ตัวหน้า"
-              }
-            },
-            {
-              "number": "921",
-              "score": 0.8514,
-              "feature_breakdown": {
-                "digit_sum": 12,
-                "even_odd": "1:2",
-                "high_low": "1:2",
-                "unique_digits": 3,
-                "span": 8,
-                "gap_draws": 649,
-                "hazard_score": 1.07,
-                "flow_signal": "ไหลจาก 3 ตัวหน้า",
-                "pattern_label": "แต้ม 12 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวหน้า"
-              }
-            },
-            {
-              "number": "238",
-              "score": 0.8499,
-              "feature_breakdown": {
-                "digit_sum": 13,
-                "even_odd": "2:1",
-                "high_low": "1:2",
-                "unique_digits": 3,
-                "span": 6,
-                "gap_draws": 498,
-                "hazard_score": 1.0,
                 "flow_signal": "ไหลจากท้ายรางวัลที่ 1",
-                "pattern_label": "แต้ม 13 | คู่:คี่ 2:1 | ไหลจากท้ายรางวัลที่ 1"
+                "pattern_label": "แต้ม 10 | คู่:คี่ 1:2 | ไหลจากท้ายรางวัลที่ 1"
               }
             },
             {
               "number": "328",
-              "score": 0.8443,
+              "score": 0.869,
               "feature_breakdown": {
                 "digit_sum": 13,
                 "even_odd": "2:1",
                 "high_low": "1:2",
                 "unique_digits": 3,
                 "span": 6,
-                "gap_draws": 749,
-                "hazard_score": 1.12,
-                "flow_signal": "ไหลจากท้ายรางวัลที่ 1",
-                "pattern_label": "แต้ม 13 | คู่:คี่ 2:1 | ไหลจากท้ายรางวัลที่ 1"
-              }
-            },
-            {
-              "number": "630",
-              "score": 0.8393,
-              "feature_breakdown": {
-                "digit_sum": 9,
-                "even_odd": "2:1",
-                "high_low": "1:2",
-                "unique_digits": 3,
-                "span": 6,
-                "gap_draws": 749,
+                "gap_draws": 750,
                 "hazard_score": 1.12,
                 "flow_signal": "ไหลจาก 3 ตัวหน้า",
-                "pattern_label": "แต้ม 9 | คู่:คี่ 2:1 | ไหลจาก 3 ตัวหน้า"
+                "pattern_label": "แต้ม 13 | คู่:คี่ 2:1 | ไหลจาก 3 ตัวหน้า"
               }
             },
             {
               "number": "529",
-              "score": 0.8266,
+              "score": 0.8663,
               "feature_breakdown": {
                 "digit_sum": 16,
                 "even_odd": "1:2",
                 "high_low": "2:1",
                 "unique_digits": 3,
                 "span": 7,
-                "gap_draws": 749,
+                "gap_draws": 750,
                 "hazard_score": 1.12,
+                "flow_signal": "ไหลจาก 3 ตัวท้าย",
+                "pattern_label": "แต้ม 16 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวท้าย"
+              }
+            },
+            {
+              "number": "934",
+              "score": 0.836,
+              "feature_breakdown": {
+                "digit_sum": 16,
+                "even_odd": "1:2",
+                "high_low": "1:2",
+                "unique_digits": 3,
+                "span": 6,
+                "gap_draws": 79,
+                "hazard_score": 0.83,
                 "flow_signal": "ไหลจาก 3 ตัวหน้า",
                 "pattern_label": "แต้ม 16 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวหน้า"
               }
+            },
+            {
+              "number": "536",
+              "score": 0.8267,
+              "feature_breakdown": {
+                "digit_sum": 14,
+                "even_odd": "1:2",
+                "high_low": "2:1",
+                "unique_digits": 3,
+                "span": 3,
+                "gap_draws": 550,
+                "hazard_score": 1.02,
+                "flow_signal": "ไหลจาก 3 ตัวหน้า",
+                "pattern_label": "แต้ม 14 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวหน้า"
+              }
+            },
+            {
+              "number": "932",
+              "score": 0.8098,
+              "feature_breakdown": {
+                "digit_sum": 14,
+                "even_odd": "1:2",
+                "high_low": "1:2",
+                "unique_digits": 3,
+                "span": 7,
+                "gap_draws": 750,
+                "hazard_score": 1.12,
+                "flow_signal": "ไหลจาก 3 ตัวท้าย",
+                "pattern_label": "แต้ม 14 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวท้าย"
+              }
             }
           ],
-          "weight": 0.146
+          "weight": 0.125
         },
         "frequency": {
           "top10": [
             {
               "number": "719",
-              "score": 1.1126
-            },
-            {
-              "number": "714",
-              "score": 1.1037
+              "score": 1.1111
             },
             {
               "number": "119",
-              "score": 1.1015
+              "score": 1.1022
+            },
+            {
+              "number": "714",
+              "score": 1.1022
             },
             {
               "number": "919",
-              "score": 1.1015
-            },
-            {
-              "number": "819",
-              "score": 1.0992
+              "score": 1.1
             },
             {
               "number": "219",
-              "score": 1.097
+              "score": 1.0978
+            },
+            {
+              "number": "819",
+              "score": 1.0978
             },
             {
               "number": "114",
-              "score": 1.0926
+              "score": 1.0933
             },
             {
               "number": "519",
-              "score": 1.0926
+              "score": 1.0911
+            },
+            {
+              "number": "710",
+              "score": 1.0911
             },
             {
               "number": "739",
-              "score": 1.0926
-            },
-            {
-              "number": "914",
-              "score": 1.0926
+              "score": 1.0911
             }
           ],
-          "weight": 0.146
+          "weight": 0.125
         },
         "markov": {
           "top10": [
             {
-              "number": "805",
+              "number": "330",
               "score": 1.0
             },
             {
-              "number": "905",
-              "score": 1.0
+              "number": "333",
+              "score": 0.9231
             },
             {
-              "number": "815",
-              "score": 0.875
+              "number": "530",
+              "score": 0.9231
             },
             {
-              "number": "885",
-              "score": 0.875
+              "number": "533",
+              "score": 0.8521
             },
             {
-              "number": "915",
-              "score": 0.875
+              "number": "310",
+              "score": 0.8182
             },
             {
-              "number": "985",
-              "score": 0.875
+              "number": "331",
+              "score": 0.7692
             },
             {
-              "number": "605",
-              "score": 0.8667
+              "number": "332",
+              "score": 0.7692
             },
             {
-              "number": "801",
-              "score": 0.8333
+              "number": "313",
+              "score": 0.7552
             },
             {
-              "number": "804",
-              "score": 0.8333
+              "number": "510",
+              "score": 0.7552
             },
             {
-              "number": "809",
-              "score": 0.8333
+              "number": "531",
+              "score": 0.7101
             }
           ],
-          "weight": 0.271
+          "weight": 0.292
         },
         "arima": {
           "top10": [
             {
               "number": "916",
-              "score": 0.002377
+              "score": 0.00237
             },
             {
               "number": "816",
-              "score": 0.002345
-            },
-            {
-              "number": "516",
-              "score": 0.002146
+              "score": 0.002336
             },
             {
               "number": "616",
-              "score": 0.002146
+              "score": 0.002162
+            },
+            {
+              "number": "516",
+              "score": 0.002137
             },
             {
               "number": "216",
-              "score": 0.00204
+              "score": 0.002056
             },
             {
               "number": "936",
-              "score": 0.00204
+              "score": 0.002028
             },
             {
               "number": "836",
-              "score": 0.002013
+              "score": 0.001999
             },
             {
               "number": "016",
-              "score": 0.001962
+              "score": 0.001955
             },
             {
               "number": "917",
-              "score": 0.001953
+              "score": 0.001943
             },
             {
               "number": "946",
-              "score": 0.001953
+              "score": 0.00193
             }
           ],
           "weight": 0.083
@@ -1036,44 +1033,44 @@
         "prophet": {
           "top10": [
             {
-              "number": "407",
-              "score": 0.005497
-            },
-            {
-              "number": "400",
-              "score": 0.00525
-            },
-            {
-              "number": "408",
-              "score": 0.005148
-            },
-            {
-              "number": "707",
-              "score": 0.005025
-            },
-            {
-              "number": "700",
-              "score": 0.0048
-            },
-            {
-              "number": "708",
-              "score": 0.004706
-            },
-            {
-              "number": "401",
-              "score": 0.004588
-            },
-            {
-              "number": "477",
-              "score": 0.004437
-            },
-            {
-              "number": "447",
-              "score": 0.004396
+              "number": "476",
+              "score": 0.009503
             },
             {
               "number": "470",
-              "score": 0.004239
+              "score": 0.007804
+            },
+            {
+              "number": "276",
+              "score": 0.007639
+            },
+            {
+              "number": "479",
+              "score": 0.007517
+            },
+            {
+              "number": "406",
+              "score": 0.007371
+            },
+            {
+              "number": "478",
+              "score": 0.006822
+            },
+            {
+              "number": "270",
+              "score": 0.006273
+            },
+            {
+              "number": "176",
+              "score": 0.006098
+            },
+            {
+              "number": "400",
+              "score": 0.006053
+            },
+            {
+              "number": "279",
+              "score": 0.006043
             }
           ],
           "weight": 0.08
@@ -1081,121 +1078,178 @@
         "lstm": {
           "top10": [
             {
-              "number": "143",
-              "score": 0.1943
+              "number": "500",
+              "score": 0.1611
             },
             {
-              "number": "143",
-              "score": 0.1943
+              "number": "500",
+              "score": 0.1611
             },
             {
-              "number": "143",
-              "score": 0.1943
+              "number": "500",
+              "score": 0.1611
             },
             {
-              "number": "143",
-              "score": 0.1943
+              "number": "500",
+              "score": 0.1611
             },
             {
-              "number": "400",
-              "score": 0.1296
+              "number": "413",
+              "score": 0.1512
             },
             {
-              "number": "400",
-              "score": 0.1296
+              "number": "413",
+              "score": 0.1512
             },
             {
-              "number": "400",
-              "score": 0.1296
+              "number": "413",
+              "score": 0.1512
             },
             {
-              "number": "031",
-              "score": 0.1113
+              "number": "685",
+              "score": 0.132
             },
             {
-              "number": "031",
-              "score": 0.1113
+              "number": "685",
+              "score": 0.132
             },
             {
-              "number": "031",
-              "score": 0.1113
+              "number": "685",
+              "score": 0.132
             }
           ],
-          "weight": 0.146
+          "weight": 0.104
         },
         "monte_carlo": {
           "top10": [
             {
-              "number": "615",
+              "number": "531",
               "score": 1.0,
-              "sim_hits": 109,
+              "sim_hits": 112,
               "percentage": 0.22
             },
             {
-              "number": "919",
-              "score": 0.9908,
-              "sim_hits": 108,
+              "number": "530",
+              "score": 0.9821,
+              "sim_hits": 110,
               "percentage": 0.22
             },
             {
-              "number": "814",
-              "score": 0.9266,
-              "sim_hits": 101,
-              "percentage": 0.2
-            },
-            {
-              "number": "609",
-              "score": 0.8991,
+              "number": "536",
+              "score": 0.875,
               "sim_hits": 98,
               "percentage": 0.2
             },
             {
-              "number": "115",
-              "score": 0.8991,
-              "sim_hits": 98,
-              "percentage": 0.2
-            },
-            {
-              "number": "616",
-              "score": 0.8899,
-              "sim_hits": 97,
+              "number": "330",
+              "score": 0.8571,
+              "sim_hits": 96,
               "percentage": 0.19
             },
             {
-              "number": "936",
-              "score": 0.8716,
-              "sim_hits": 95,
+              "number": "519",
+              "score": 0.8304,
+              "sim_hits": 93,
               "percentage": 0.19
             },
             {
-              "number": "915",
-              "score": 0.8624,
-              "sim_hits": 94,
-              "percentage": 0.19
-            },
-            {
-              "number": "619",
-              "score": 0.8257,
-              "sim_hits": 90,
+              "number": "831",
+              "score": 0.8214,
+              "sim_hits": 92,
               "percentage": 0.18
             },
             {
-              "number": "916",
-              "score": 0.8257,
-              "sim_hits": 90,
+              "number": "033",
+              "score": 0.8125,
+              "sim_hits": 91,
+              "percentage": 0.18
+            },
+            {
+              "number": "336",
+              "score": 0.7946,
+              "sim_hits": 89,
+              "percentage": 0.18
+            },
+            {
+              "number": "830",
+              "score": 0.7857,
+              "sim_hits": 88,
+              "percentage": 0.18
+            },
+            {
+              "number": "535",
+              "score": 0.7857,
+              "sim_hits": 88,
               "percentage": 0.18
             }
           ],
-          "weight": 0.083
+          "weight": 0.08
         }
       },
       "ensemble": {
         "top10": [
           {
-            "number": "915",
+            "number": "530",
             "score": 1.0,
             "model_votes": [
               "markov",
+              "monte_carlo"
+            ],
+            "feature_breakdown": {
+              "digit_sum": 8,
+              "even_odd": "1:2",
+              "high_low": "1:2",
+              "unique_digits": 3,
+              "span": 5,
+              "gap_draws": 37,
+              "hazard_score": 1.0,
+              "flow_signal": "ไหลจาก 3 ตัวท้าย",
+              "pattern_label": "แต้ม 8 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวท้าย"
+            }
+          },
+          {
+            "number": "330",
+            "score": 0.9945,
+            "model_votes": [
+              "markov",
+              "monte_carlo"
+            ],
+            "feature_breakdown": {
+              "digit_sum": 6,
+              "even_odd": "1:2",
+              "high_low": "0:3",
+              "unique_digits": 2,
+              "span": 3,
+              "gap_draws": 290,
+              "hazard_score": 1.0,
+              "flow_signal": "ไหลจาก 3 ตัวท้าย",
+              "pattern_label": "แต้ม 6 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวท้าย"
+            }
+          },
+          {
+            "number": "531",
+            "score": 0.8742,
+            "model_votes": [
+              "markov",
+              "monte_carlo"
+            ],
+            "feature_breakdown": {
+              "digit_sum": 9,
+              "even_odd": "0:3",
+              "high_low": "1:2",
+              "unique_digits": 3,
+              "span": 4,
+              "gap_draws": 12,
+              "hazard_score": 1.0,
+              "flow_signal": "ไหลจาก 3 ตัวท้าย",
+              "pattern_label": "แต้ม 9 | คู่:คี่ 0:3 | ไหลจาก 3 ตัวท้าย"
+            }
+          },
+          {
+            "number": "519",
+            "score": 0.6491,
+            "model_votes": [
+              "frequency",
               "monte_carlo"
             ],
             "feature_breakdown": {
@@ -1204,184 +1258,130 @@
               "high_low": "2:1",
               "unique_digits": 3,
               "span": 8,
-              "gap_draws": 81,
+              "gap_draws": 66,
               "hazard_score": 1.0,
-              "flow_signal": "ไหลจาก 2 ตัวล่าง",
-              "pattern_label": "แต้ม 15 | คู่:คี่ 0:3 | ไหลจาก 2 ตัวล่าง"
+              "flow_signal": "ไหลจาก 3 ตัวท้าย",
+              "pattern_label": "แต้ม 15 | คู่:คี่ 0:3 | ไหลจาก 3 ตัวท้าย"
             }
           },
           {
-            "number": "919",
-            "score": 0.8806,
+            "number": "536",
+            "score": 0.5973,
             "model_votes": [
-              "frequency",
+              "feature_pattern",
               "monte_carlo"
             ],
             "feature_breakdown": {
-              "digit_sum": 19,
-              "even_odd": "0:3",
-              "high_low": "2:1",
-              "unique_digits": 2,
-              "span": 8,
-              "gap_draws": 364,
-              "hazard_score": 1.0,
-              "flow_signal": "ไหลจาก 2 ตัวล่าง",
-              "pattern_label": "แต้ม 19 | คู่:คี่ 0:3 | ไหลจาก 2 ตัวล่าง"
-            }
-          },
-          {
-            "number": "805",
-            "score": 0.6513,
-            "model_votes": [
-              "markov"
-            ],
-            "feature_breakdown": {
-              "digit_sum": 13,
-              "even_odd": "2:1",
-              "high_low": "2:1",
-              "unique_digits": 3,
-              "span": 8,
-              "gap_draws": 204,
-              "hazard_score": 1.0,
-              "flow_signal": "ไหลจาก 3 ตัวท้าย",
-              "pattern_label": "แต้ม 13 | คู่:คี่ 2:1 | ไหลจาก 3 ตัวท้าย"
-            }
-          },
-          {
-            "number": "905",
-            "score": 0.6513,
-            "model_votes": [
-              "markov"
-            ],
-            "feature_breakdown": {
               "digit_sum": 14,
               "even_odd": "1:2",
               "high_low": "2:1",
               "unique_digits": 3,
-              "span": 9,
-              "gap_draws": 749,
-              "hazard_score": 1.0,
-              "flow_signal": "ไหลจาก 3 ตัวท้าย",
-              "pattern_label": "แต้ม 14 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวท้าย"
-            }
-          },
-          {
-            "number": "815",
-            "score": 0.5699,
-            "model_votes": [
-              "markov"
-            ],
-            "feature_breakdown": {
-              "digit_sum": 14,
-              "even_odd": "1:2",
-              "high_low": "2:1",
-              "unique_digits": 3,
-              "span": 7,
-              "gap_draws": 749,
-              "hazard_score": 1.0,
-              "flow_signal": "ไหลจาก 2 ตัวล่าง",
-              "pattern_label": "แต้ม 14 | คู่:คี่ 1:2 | ไหลจาก 2 ตัวล่าง"
-            }
-          },
-          {
-            "number": "885",
-            "score": 0.5699,
-            "model_votes": [
-              "markov"
-            ],
-            "feature_breakdown": {
-              "digit_sum": 21,
-              "even_odd": "2:1",
-              "high_low": "3:0",
-              "unique_digits": 2,
               "span": 3,
-              "gap_draws": 749,
-              "hazard_score": 1.0,
-              "flow_signal": "โครงสร้าง 5D สมดุล",
-              "pattern_label": "แต้ม 21 | คู่:คี่ 2:1 | โครงสร้าง 5D สมดุล"
+              "gap_draws": 550,
+              "hazard_score": 1.02,
+              "flow_signal": "ไหลจาก 3 ตัวหน้า",
+              "pattern_label": "แต้ม 14 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวหน้า"
             }
           },
           {
-            "number": "985",
-            "score": 0.5699,
-            "model_votes": [
-              "markov"
-            ],
-            "feature_breakdown": {
-              "digit_sum": 22,
-              "even_odd": "1:2",
-              "high_low": "3:0",
-              "unique_digits": 3,
-              "span": 4,
-              "gap_draws": 192,
-              "hazard_score": 1.0,
-              "flow_signal": "โครงสร้าง 5D สมดุล",
-              "pattern_label": "แต้ม 22 | คู่:คี่ 1:2 | โครงสร้าง 5D สมดุล"
-            }
-          },
-          {
-            "number": "605",
-            "score": 0.5645,
-            "model_votes": [
-              "markov"
-            ],
-            "feature_breakdown": {
-              "digit_sum": 11,
-              "even_odd": "2:1",
-              "high_low": "2:1",
-              "unique_digits": 3,
-              "span": 6,
-              "gap_draws": 425,
-              "hazard_score": 1.0,
-              "flow_signal": "ไหลจาก 3 ตัวท้าย",
-              "pattern_label": "แต้ม 11 | คู่:คี่ 2:1 | ไหลจาก 3 ตัวท้าย"
-            }
-          },
-          {
-            "number": "801",
-            "score": 0.5428,
+            "number": "333",
+            "score": 0.5785,
             "model_votes": [
               "markov"
             ],
             "feature_breakdown": {
               "digit_sum": 9,
-              "even_odd": "2:1",
-              "high_low": "1:2",
-              "unique_digits": 3,
-              "span": 8,
-              "gap_draws": 749,
+              "even_odd": "0:3",
+              "high_low": "0:3",
+              "unique_digits": 1,
+              "span": 0,
+              "gap_draws": 126,
               "hazard_score": 1.0,
-              "flow_signal": "ไหลจาก 3 ตัวท้าย",
-              "pattern_label": "แต้ม 9 | คู่:คี่ 2:1 | ไหลจาก 3 ตัวท้าย"
+              "flow_signal": "โครงสร้าง 5D สมดุล",
+              "pattern_label": "แต้ม 9 | คู่:คี่ 0:3 | โครงสร้าง 5D สมดุล"
             }
           },
           {
-            "number": "804",
-            "score": 0.5428,
+            "number": "533",
+            "score": 0.534,
             "model_votes": [
               "markov"
             ],
             "feature_breakdown": {
-              "digit_sum": 12,
-              "even_odd": "3:0",
+              "digit_sum": 11,
+              "even_odd": "0:3",
               "high_low": "1:2",
+              "unique_digits": 2,
+              "span": 2,
+              "gap_draws": 206,
+              "hazard_score": 1.0,
+              "flow_signal": "ไหลจาก 2 ตัวล่าง",
+              "pattern_label": "แต้ม 11 | คู่:คี่ 0:3 | ไหลจาก 2 ตัวล่าง"
+            }
+          },
+          {
+            "number": "310",
+            "score": 0.5127,
+            "model_votes": [
+              "markov"
+            ],
+            "feature_breakdown": {
+              "digit_sum": 4,
+              "even_odd": "1:2",
+              "high_low": "0:3",
               "unique_digits": 3,
-              "span": 8,
-              "gap_draws": 3,
+              "span": 3,
+              "gap_draws": 76,
               "hazard_score": 1.0,
               "flow_signal": "ไหลจาก 3 ตัวท้าย",
-              "pattern_label": "แต้ม 12 | คู่:คี่ 3:0 | ไหลจาก 3 ตัวท้าย"
+              "pattern_label": "แต้ม 4 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวท้าย"
+            }
+          },
+          {
+            "number": "331",
+            "score": 0.482,
+            "model_votes": [
+              "markov"
+            ],
+            "feature_breakdown": {
+              "digit_sum": 7,
+              "even_odd": "0:3",
+              "high_low": "0:3",
+              "unique_digits": 2,
+              "span": 2,
+              "gap_draws": 750,
+              "hazard_score": 1.0,
+              "flow_signal": "ไหลจาก 3 ตัวท้าย",
+              "pattern_label": "แต้ม 7 | คู่:คี่ 0:3 | ไหลจาก 3 ตัวท้าย"
+            }
+          },
+          {
+            "number": "332",
+            "score": 0.482,
+            "model_votes": [
+              "markov"
+            ],
+            "feature_breakdown": {
+              "digit_sum": 8,
+              "even_odd": "1:2",
+              "high_low": "0:3",
+              "unique_digits": 2,
+              "span": 1,
+              "gap_draws": 602,
+              "hazard_score": 1.0,
+              "flow_signal": "ไหลจาก 3 ตัวท้าย",
+              "pattern_label": "แต้ม 8 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวท้าย"
             }
           }
         ],
         "weights": {
-          "feature_pattern": 0.146,
-          "frequency": 0.146,
-          "markov": 0.271,
+          "feature_pattern": 0.125,
+          "frequency": 0.125,
+          "markov": 0.292,
           "arima": 0.083,
           "prophet": 0.08,
-          "lstm": 0.146,
-          "monte_carlo": 0.083
+          "lstm": 0.104,
+          "monte_carlo": 0.08
         },
         "positional_breakdown": [
           {
@@ -1389,16 +1389,16 @@
             "position_name": "หลักร้อย",
             "top_digits": [
               {
-                "digit": "9",
-                "probability": 13.0
+                "digit": "5",
+                "probability": 12.2
               },
               {
-                "digit": "8",
-                "probability": 12.4
+                "digit": "3",
+                "probability": 10.7
               },
               {
-                "digit": "6",
-                "probability": 11.7
+                "digit": "0",
+                "probability": 10.2
               }
             ]
           },
@@ -1407,16 +1407,16 @@
             "position_name": "หลักสิบ",
             "top_digits": [
               {
+                "digit": "3",
+                "probability": 14.1
+              },
+              {
                 "digit": "1",
                 "probability": 13.1
               },
               {
-                "digit": "8",
-                "probability": 11.2
-              },
-              {
-                "digit": "3",
-                "probability": 10.7
+                "digit": "4",
+                "probability": 10.9
               }
             ]
           },
@@ -1425,22 +1425,22 @@
             "position_name": "หลักหน่วย",
             "top_digits": [
               {
-                "digit": "6",
+                "digit": "0",
                 "probability": 11.6
               },
               {
-                "digit": "5",
-                "probability": 11.4
+                "digit": "1",
+                "probability": 10.9
               },
               {
-                "digit": "1",
-                "probability": 11.0
+                "digit": "3",
+                "probability": 10.3
               }
             ]
           }
         ],
         "digit_sum_analysis": {
-          "average_sum": 13.7,
+          "average_sum": 13.1,
           "expected_range": "9 - 18"
         },
         "radar_profile": {
@@ -1477,7 +1477,7 @@
             98,
             93,
             84,
-            75,
+            70,
             83
           ],
           "top_number": "634"
@@ -1497,281 +1497,281 @@
                 "high_low": "2:1",
                 "unique_digits": 3,
                 "span": 5,
-                "gap_draws": 607,
+                "gap_draws": 608,
                 "hazard_score": 1.05,
-                "flow_signal": "ไหลจาก 3 ตัวหน้า",
-                "pattern_label": "แต้ม 15 | คู่:คี่ 2:1 | ไหลจาก 3 ตัวหน้า"
-              }
-            },
-            {
-              "number": "615",
-              "score": 0.9687,
-              "feature_breakdown": {
-                "digit_sum": 12,
-                "even_odd": "1:2",
-                "high_low": "2:1",
-                "unique_digits": 3,
-                "span": 5,
-                "gap_draws": 385,
-                "hazard_score": 0.94,
-                "flow_signal": "ไหลจาก 3 ตัวหน้า",
-                "pattern_label": "แต้ม 12 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวหน้า"
-              }
-            },
-            {
-              "number": "483",
-              "score": 0.8806,
-              "feature_breakdown": {
-                "digit_sum": 15,
-                "even_odd": "2:1",
-                "high_low": "1:2",
-                "unique_digits": 3,
-                "span": 5,
-                "gap_draws": 321,
-                "hazard_score": 0.91,
                 "flow_signal": "ไหลจาก 3 ตัวท้าย",
                 "pattern_label": "แต้ม 15 | คู่:คี่ 2:1 | ไหลจาก 3 ตัวท้าย"
               }
             },
             {
               "number": "617",
-              "score": 0.8685,
+              "score": 0.8583,
               "feature_breakdown": {
                 "digit_sum": 14,
                 "even_odd": "1:2",
                 "high_low": "2:1",
                 "unique_digits": 3,
                 "span": 6,
-                "gap_draws": 749,
+                "gap_draws": 750,
                 "hazard_score": 1.12,
-                "flow_signal": "ไหลจาก 3 ตัวหน้า",
-                "pattern_label": "แต้ม 14 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวหน้า"
+                "flow_signal": "ไหลจาก 3 ตัวท้าย",
+                "pattern_label": "แต้ม 14 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวท้าย"
               }
             },
             {
-              "number": "625",
-              "score": 0.8566,
+              "number": "427",
+              "score": 0.8306,
               "feature_breakdown": {
                 "digit_sum": 13,
                 "even_odd": "2:1",
-                "high_low": "2:1",
+                "high_low": "1:2",
                 "unique_digits": 3,
-                "span": 4,
-                "gap_draws": 98,
-                "hazard_score": 0.83,
-                "flow_signal": "ไหลจาก 3 ตัวหน้า",
-                "pattern_label": "แต้ม 13 | คู่:คี่ 2:1 | ไหลจาก 3 ตัวหน้า"
+                "span": 5,
+                "gap_draws": 454,
+                "hazard_score": 0.98,
+                "flow_signal": "ไหลจาก 3 ตัวท้าย",
+                "pattern_label": "แต้ม 13 | คู่:คี่ 2:1 | ไหลจาก 3 ตัวท้าย"
               }
             },
             {
-              "number": "385",
-              "score": 0.8524,
+              "number": "651",
+              "score": 0.8226,
               "feature_breakdown": {
-                "digit_sum": 16,
+                "digit_sum": 12,
                 "even_odd": "1:2",
                 "high_low": "2:1",
                 "unique_digits": 3,
                 "span": 5,
-                "gap_draws": 749,
-                "hazard_score": 1.12,
-                "flow_signal": "ไหลจากท้ายรางวัลที่ 1",
-                "pattern_label": "แต้ม 16 | คู่:คี่ 1:2 | ไหลจากท้ายรางวัลที่ 1"
+                "gap_draws": 440,
+                "hazard_score": 0.97,
+                "flow_signal": "ไหลจาก 3 ตัวหน้า",
+                "pattern_label": "แต้ม 12 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวหน้า"
               }
             },
             {
               "number": "613",
-              "score": 0.8211,
+              "score": 0.8029,
               "feature_breakdown": {
                 "digit_sum": 10,
                 "even_odd": "1:2",
                 "high_low": "1:2",
                 "unique_digits": 3,
                 "span": 5,
-                "gap_draws": 749,
+                "gap_draws": 750,
+                "hazard_score": 1.12,
+                "flow_signal": "ไหลจากท้ายรางวัลที่ 1",
+                "pattern_label": "แต้ม 10 | คู่:คี่ 1:2 | ไหลจากท้ายรางวัลที่ 1"
+              }
+            },
+            {
+              "number": "473",
+              "score": 0.7675,
+              "feature_breakdown": {
+                "digit_sum": 14,
+                "even_odd": "1:2",
+                "high_low": "1:2",
+                "unique_digits": 3,
+                "span": 4,
+                "gap_draws": 750,
                 "hazard_score": 1.12,
                 "flow_signal": "ไหลจาก 3 ตัวหน้า",
-                "pattern_label": "แต้ม 10 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวหน้า"
+                "pattern_label": "แต้ม 14 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวหน้า"
               }
             },
             {
-              "number": "427",
-              "score": 0.8145,
+              "number": "923",
+              "score": 0.7563,
               "feature_breakdown": {
-                "digit_sum": 13,
-                "even_odd": "2:1",
+                "digit_sum": 14,
+                "even_odd": "1:2",
                 "high_low": "1:2",
                 "unique_digits": 3,
-                "span": 5,
-                "gap_draws": 453,
-                "hazard_score": 0.98,
-                "flow_signal": "ไหลจาก 3 ตัวหน้า",
-                "pattern_label": "แต้ม 13 | คู่:คี่ 2:1 | ไหลจาก 3 ตัวหน้า"
+                "span": 7,
+                "gap_draws": 739,
+                "hazard_score": 1.11,
+                "flow_signal": "ไหลจาก 3 ตัวท้าย",
+                "pattern_label": "แต้ม 14 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวท้าย"
               }
             },
             {
-              "number": "641",
-              "score": 0.7925,
+              "number": "653",
+              "score": 0.7176,
               "feature_breakdown": {
-                "digit_sum": 11,
-                "even_odd": "2:1",
-                "high_low": "1:2",
-                "unique_digits": 3,
-                "span": 5,
-                "gap_draws": 706,
-                "hazard_score": 1.1,
-                "flow_signal": "ไหลจาก 3 ตัวหน้า",
-                "pattern_label": "แต้ม 11 | คู่:คี่ 2:1 | ไหลจาก 3 ตัวหน้า"
-              }
-            },
-            {
-              "number": "605",
-              "score": 0.7868,
-              "feature_breakdown": {
-                "digit_sum": 11,
-                "even_odd": "2:1",
+                "digit_sum": 14,
+                "even_odd": "1:2",
                 "high_low": "2:1",
                 "unique_digits": 3,
-                "span": 6,
-                "gap_draws": 749,
+                "span": 3,
+                "gap_draws": 750,
                 "hazard_score": 1.12,
                 "flow_signal": "ไหลจาก 3 ตัวหน้า",
-                "pattern_label": "แต้ม 11 | คู่:คี่ 2:1 | ไหลจาก 3 ตัวหน้า"
+                "pattern_label": "แต้ม 14 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวหน้า"
+              }
+            },
+            {
+              "number": "834",
+              "score": 0.7092,
+              "feature_breakdown": {
+                "digit_sum": 15,
+                "even_odd": "2:1",
+                "high_low": "1:2",
+                "unique_digits": 3,
+                "span": 5,
+                "gap_draws": 750,
+                "hazard_score": 1.12,
+                "flow_signal": "ไหลจาก 3 ตัวหน้า",
+                "pattern_label": "แต้ม 15 | คู่:คี่ 2:1 | ไหลจาก 3 ตัวหน้า"
+              }
+            },
+            {
+              "number": "438",
+              "score": 0.7026,
+              "feature_breakdown": {
+                "digit_sum": 15,
+                "even_odd": "2:1",
+                "high_low": "1:2",
+                "unique_digits": 3,
+                "span": 5,
+                "gap_draws": 750,
+                "hazard_score": 1.12,
+                "flow_signal": "ไหลจาก 3 ตัวหน้า",
+                "pattern_label": "แต้ม 15 | คู่:คี่ 2:1 | ไหลจาก 3 ตัวหน้า"
               }
             }
           ],
-          "weight": 0.146
+          "weight": 0.125
         },
         "frequency": {
           "top10": [
             {
               "number": "991",
-              "score": 1.1371
+              "score": 1.1356
             },
             {
               "number": "921",
-              "score": 1.1304
+              "score": 1.1289
             },
             {
               "number": "491",
-              "score": 1.1282
+              "score": 1.1267
             },
             {
               "number": "421",
-              "score": 1.1215
+              "score": 1.12
             },
             {
               "number": "951",
-              "score": 1.1215
+              "score": 1.12
             },
             {
               "number": "911",
-              "score": 1.117
+              "score": 1.1156
             },
             {
               "number": "961",
-              "score": 1.1148
+              "score": 1.1133
             },
             {
               "number": "451",
-              "score": 1.1126
+              "score": 1.1111
             },
             {
               "number": "411",
-              "score": 1.1081
+              "score": 1.1067
             },
             {
               "number": "461",
-              "score": 1.1059
+              "score": 1.1044
             }
           ],
-          "weight": 0.146
+          "weight": 0.125
         },
         "markov": {
           "top10": [
             {
-              "number": "013",
+              "number": "011",
               "score": 1.0
             },
             {
-              "number": "713",
-              "score": 1.0
+              "number": "111",
+              "score": 0.8889
             },
             {
-              "number": "023",
-              "score": 0.9231
+              "number": "411",
+              "score": 0.8889
             },
             {
-              "number": "723",
-              "score": 0.9231
+              "number": "511",
+              "score": 0.8889
+            },
+            {
+              "number": "711",
+              "score": 0.8889
+            },
+            {
+              "number": "911",
+              "score": 0.8889
+            },
+            {
+              "number": "015",
+              "score": 0.8333
             },
             {
               "number": "016",
-              "score": 0.9167
+              "score": 0.75
             },
             {
-              "number": "716",
-              "score": 0.9167
+              "number": "017",
+              "score": 0.75
             },
             {
-              "number": "026",
-              "score": 0.8462
-            },
-            {
-              "number": "063",
-              "score": 0.8462
-            },
-            {
-              "number": "726",
-              "score": 0.8462
-            },
-            {
-              "number": "763",
-              "score": 0.8462
+              "number": "018",
+              "score": 0.75
             }
           ],
-          "weight": 0.271
+          "weight": 0.292
         },
         "arima": {
           "top10": [
             {
-              "number": "370",
-              "score": 0.001914
-            },
-            {
               "number": "371",
-              "score": 0.001899
+              "score": 0.001911
             },
             {
-              "number": "310",
-              "score": 0.001816
+              "number": "370",
+              "score": 0.001894
             },
             {
-              "number": "970",
-              "score": 0.001812
+              "number": "971",
+              "score": 0.001813
             },
             {
               "number": "311",
               "score": 0.001802
             },
             {
-              "number": "971",
-              "score": 0.001798
+              "number": "970",
+              "score": 0.001796
             },
             {
-              "number": "320",
-              "score": 0.001761
-            },
-            {
-              "number": "360",
-              "score": 0.001752
+              "number": "310",
+              "score": 0.001786
             },
             {
               "number": "321",
-              "score": 0.001747
+              "score": 0.001744
             },
             {
               "number": "361",
-              "score": 0.001739
+              "score": 0.001744
+            },
+            {
+              "number": "320",
+              "score": 0.001728
+            },
+            {
+              "number": "360",
+              "score": 0.001728
             }
           ],
           "weight": 0.083
@@ -1779,44 +1779,44 @@
         "prophet": {
           "top10": [
             {
-              "number": "996",
-              "score": 0.005431
+              "number": "966",
+              "score": 0.005995
             },
             {
               "number": "926",
-              "score": 0.004989
+              "score": 0.005798
             },
             {
               "number": "946",
-              "score": 0.004517
+              "score": 0.005501
             },
             {
-              "number": "991",
-              "score": 0.00446
+              "number": "996",
+              "score": 0.005146
             },
             {
-              "number": "096",
-              "score": 0.004375
+              "number": "967",
+              "score": 0.005099
             },
             {
-              "number": "966",
-              "score": 0.004307
+              "number": "927",
+              "score": 0.004931
             },
             {
-              "number": "999",
-              "score": 0.004271
+              "number": "947",
+              "score": 0.004679
             },
             {
-              "number": "997",
-              "score": 0.004151
+              "number": "961",
+              "score": 0.004643
             },
             {
               "number": "921",
-              "score": 0.004097
+              "score": 0.00449
             },
             {
-              "number": "596",
-              "score": 0.004054
+              "number": "960",
+              "score": 0.004417
             }
           ],
           "weight": 0.08
@@ -1824,120 +1824,121 @@
         "lstm": {
           "top10": [
             {
-              "number": "961",
-              "score": 0.1777
+              "number": "910",
+              "score": 0.1733
             },
             {
-              "number": "961",
-              "score": 0.1777
+              "number": "910",
+              "score": 0.1733
             },
             {
-              "number": "961",
-              "score": 0.1777
+              "number": "910",
+              "score": 0.1733
             },
             {
-              "number": "961",
-              "score": 0.1777
+              "number": "910",
+              "score": 0.1733
             },
             {
-              "number": "018",
-              "score": 0.1541
+              "number": "521",
+              "score": 0.1301
             },
             {
-              "number": "018",
-              "score": 0.1541
+              "number": "521",
+              "score": 0.1301
             },
             {
-              "number": "018",
-              "score": 0.1541
+              "number": "521",
+              "score": 0.1301
             },
             {
-              "number": "373",
-              "score": 0.1214
+              "number": "256",
+              "score": 0.1125
             },
             {
-              "number": "373",
-              "score": 0.1214
+              "number": "256",
+              "score": 0.1125
             },
             {
-              "number": "373",
-              "score": 0.1214
+              "number": "256",
+              "score": 0.1125
             }
           ],
-          "weight": 0.146
+          "weight": 0.104
         },
         "monte_carlo": {
           "top10": [
             {
-              "number": "723",
+              "number": "011",
               "score": 1.0,
-              "sim_hits": 106,
-              "percentage": 0.21
+              "sim_hits": 120,
+              "percentage": 0.24
             },
             {
-              "number": "713",
-              "score": 0.9434,
-              "sim_hits": 100,
+              "number": "416",
+              "score": 0.9,
+              "sim_hits": 108,
+              "percentage": 0.22
+            },
+            {
+              "number": "311",
+              "score": 0.8417,
+              "sim_hits": 101,
               "percentage": 0.2
             },
             {
-              "number": "023",
-              "score": 0.9057,
+              "number": "871",
+              "score": 0.825,
+              "sim_hits": 99,
+              "percentage": 0.2
+            },
+            {
+              "number": "111",
+              "score": 0.825,
+              "sim_hits": 99,
+              "percentage": 0.2
+            },
+            {
+              "number": "921",
+              "score": 0.8167,
+              "sim_hits": 98,
+              "percentage": 0.2
+            },
+            {
+              "number": "911",
+              "score": 0.8167,
+              "sim_hits": 98,
+              "percentage": 0.2
+            },
+            {
+              "number": "411",
+              "score": 0.8,
               "sim_hits": 96,
               "percentage": 0.19
             },
             {
-              "number": "920",
-              "score": 0.8774,
-              "sim_hits": 93,
+              "number": "771",
+              "score": 0.7833,
+              "sim_hits": 94,
               "percentage": 0.19
             },
             {
-              "number": "923",
-              "score": 0.8774,
-              "sim_hits": 93,
+              "number": "971",
+              "score": 0.7833,
+              "sim_hits": 94,
               "percentage": 0.19
-            },
-            {
-              "number": "926",
-              "score": 0.8208,
-              "sim_hits": 87,
-              "percentage": 0.17
-            },
-            {
-              "number": "420",
-              "score": 0.8113,
-              "sim_hits": 86,
-              "percentage": 0.17
-            },
-            {
-              "number": "013",
-              "score": 0.8019,
-              "sim_hits": 85,
-              "percentage": 0.17
-            },
-            {
-              "number": "018",
-              "score": 0.8019,
-              "sim_hits": 85,
-              "percentage": 0.17
-            },
-            {
-              "number": "413",
-              "score": 0.7925,
-              "sim_hits": 84,
-              "percentage": 0.17
             }
           ],
-          "weight": 0.083
+          "weight": 0.08
         }
       },
       "ensemble": {
         "top10": [
           {
-            "number": "713",
+            "number": "911",
             "score": 1.0,
             "model_votes": [
+              "frequency",
               "markov",
               "monte_carlo"
             ],
@@ -1945,19 +1946,78 @@
               "digit_sum": 11,
               "even_odd": "0:3",
               "high_low": "1:2",
-              "unique_digits": 3,
-              "span": 6,
-              "gap_draws": 149,
+              "unique_digits": 2,
+              "span": 8,
+              "gap_draws": 53,
               "hazard_score": 1.0,
               "flow_signal": "ไหลจาก 3 ตัวท้าย",
               "pattern_label": "แต้ม 11 | คู่:คี่ 0:3 | ไหลจาก 3 ตัวท้าย"
             }
           },
           {
-            "number": "723",
-            "score": 0.9805,
+            "number": "411",
+            "score": 0.9921,
+            "model_votes": [
+              "frequency",
+              "markov",
+              "monte_carlo"
+            ],
+            "feature_breakdown": {
+              "digit_sum": 6,
+              "even_odd": "1:2",
+              "high_low": "0:3",
+              "unique_digits": 2,
+              "span": 3,
+              "gap_draws": 697,
+              "hazard_score": 1.0,
+              "flow_signal": "ไหลจาก 3 ตัวท้าย",
+              "pattern_label": "แต้ม 6 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวท้าย"
+            }
+          },
+          {
+            "number": "011",
+            "score": 0.8749,
             "model_votes": [
               "markov",
+              "monte_carlo"
+            ],
+            "feature_breakdown": {
+              "digit_sum": 2,
+              "even_odd": "1:2",
+              "high_low": "0:3",
+              "unique_digits": 2,
+              "span": 1,
+              "gap_draws": 77,
+              "hazard_score": 1.0,
+              "flow_signal": "ไหลจาก 3 ตัวท้าย",
+              "pattern_label": "แต้ม 2 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวท้าย"
+            }
+          },
+          {
+            "number": "111",
+            "score": 0.755,
+            "model_votes": [
+              "markov",
+              "monte_carlo"
+            ],
+            "feature_breakdown": {
+              "digit_sum": 3,
+              "even_odd": "0:3",
+              "high_low": "0:3",
+              "unique_digits": 1,
+              "span": 0,
+              "gap_draws": 90,
+              "hazard_score": 1.0,
+              "flow_signal": "ไหลจาก 3 ตัวท้าย",
+              "pattern_label": "แต้ม 3 | คู่:คี่ 0:3 | ไหลจาก 3 ตัวท้าย"
+            }
+          },
+          {
+            "number": "921",
+            "score": 0.542,
+            "model_votes": [
+              "frequency",
+              "prophet",
               "monte_carlo"
             ],
             "feature_breakdown": {
@@ -1965,73 +2025,70 @@
               "even_odd": "1:2",
               "high_low": "1:2",
               "unique_digits": 3,
-              "span": 5,
-              "gap_draws": 265,
+              "span": 8,
+              "gap_draws": 261,
               "hazard_score": 1.0,
               "flow_signal": "ไหลจาก 3 ตัวท้าย",
               "pattern_label": "แต้ม 12 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวท้าย"
             }
           },
           {
-            "number": "023",
-            "score": 0.9386,
+            "number": "511",
+            "score": 0.4616,
             "model_votes": [
-              "markov",
-              "monte_carlo"
+              "markov"
             ],
             "feature_breakdown": {
-              "digit_sum": 5,
-              "even_odd": "2:1",
-              "high_low": "0:3",
-              "unique_digits": 3,
-              "span": 3,
-              "gap_draws": 474,
+              "digit_sum": 7,
+              "even_odd": "0:3",
+              "high_low": "1:2",
+              "unique_digits": 2,
+              "span": 4,
+              "gap_draws": 750,
               "hazard_score": 1.0,
               "flow_signal": "ไหลจาก 3 ตัวท้าย",
-              "pattern_label": "แต้ม 5 | คู่:คี่ 2:1 | ไหลจาก 3 ตัวท้าย"
+              "pattern_label": "แต้ม 7 | คู่:คี่ 0:3 | ไหลจาก 3 ตัวท้าย"
             }
           },
           {
-            "number": "013",
-            "score": 0.9371,
+            "number": "711",
+            "score": 0.4616,
             "model_votes": [
-              "markov",
-              "monte_carlo"
+              "markov"
             ],
             "feature_breakdown": {
-              "digit_sum": 4,
-              "even_odd": "1:2",
-              "high_low": "0:3",
-              "unique_digits": 3,
-              "span": 3,
-              "gap_draws": 219,
+              "digit_sum": 9,
+              "even_odd": "0:3",
+              "high_low": "1:2",
+              "unique_digits": 2,
+              "span": 6,
+              "gap_draws": 392,
               "hazard_score": 1.0,
               "flow_signal": "ไหลจาก 3 ตัวท้าย",
-              "pattern_label": "แต้ม 4 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวท้าย"
+              "pattern_label": "แต้ม 9 | คู่:คี่ 0:3 | ไหลจาก 3 ตัวท้าย"
             }
           },
           {
-            "number": "961",
-            "score": 0.571,
+            "number": "015",
+            "score": 0.4327,
             "model_votes": [
-              "frequency",
-              "lstm"
+              "markov"
             ],
             "feature_breakdown": {
-              "digit_sum": 16,
+              "digit_sum": 6,
               "even_odd": "1:2",
-              "high_low": "2:1",
+              "high_low": "1:2",
               "unique_digits": 3,
-              "span": 8,
-              "gap_draws": 22,
+              "span": 5,
+              "gap_draws": 750,
               "hazard_score": 1.0,
-              "flow_signal": "ไหลจาก 2 ตัวล่าง",
-              "pattern_label": "แต้ม 16 | คู่:คี่ 1:2 | ไหลจาก 2 ตัวล่าง"
+              "flow_signal": "ไหลจาก 3 ตัวท้าย",
+              "pattern_label": "แต้ม 6 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวท้าย"
             }
           },
           {
             "number": "016",
-            "score": 0.5322,
+            "score": 0.3894,
             "model_votes": [
               "markov"
             ],
@@ -2041,94 +2098,39 @@
               "high_low": "1:2",
               "unique_digits": 3,
               "span": 6,
-              "gap_draws": 301,
+              "gap_draws": 302,
               "hazard_score": 1.0,
               "flow_signal": "ไหลจาก 3 ตัวท้าย",
               "pattern_label": "แต้ม 7 | คู่:คี่ 2:1 | ไหลจาก 3 ตัวท้าย"
             }
           },
           {
-            "number": "716",
-            "score": 0.5322,
-            "model_votes": [
-              "markov"
-            ],
-            "feature_breakdown": {
-              "digit_sum": 14,
-              "even_odd": "1:2",
-              "high_low": "2:1",
-              "unique_digits": 3,
-              "span": 6,
-              "gap_draws": 749,
-              "hazard_score": 1.0,
-              "flow_signal": "ไหลจาก 3 ตัวท้าย",
-              "pattern_label": "แต้ม 14 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวท้าย"
-            }
-          },
-          {
-            "number": "018",
-            "score": 0.5011,
-            "model_votes": [
-              "lstm",
-              "monte_carlo"
-            ],
-            "feature_breakdown": {
-              "digit_sum": 9,
-              "even_odd": "2:1",
-              "high_low": "1:2",
-              "unique_digits": 3,
-              "span": 8,
-              "gap_draws": 66,
-              "hazard_score": 1.0,
-              "flow_signal": "ไหลจาก 3 ตัวท้าย",
-              "pattern_label": "แต้ม 9 | คู่:คี่ 2:1 | ไหลจาก 3 ตัวท้าย"
-            }
-          },
-          {
-            "number": "026",
-            "score": 0.4913,
+            "number": "017",
+            "score": 0.3894,
             "model_votes": [
               "markov"
             ],
             "feature_breakdown": {
               "digit_sum": 8,
-              "even_odd": "3:0",
+              "even_odd": "1:2",
               "high_low": "1:2",
               "unique_digits": 3,
-              "span": 6,
-              "gap_draws": 347,
+              "span": 7,
+              "gap_draws": 740,
               "hazard_score": 1.0,
               "flow_signal": "ไหลจาก 3 ตัวท้าย",
-              "pattern_label": "แต้ม 8 | คู่:คี่ 3:0 | ไหลจาก 3 ตัวท้าย"
-            }
-          },
-          {
-            "number": "063",
-            "score": 0.4913,
-            "model_votes": [
-              "markov"
-            ],
-            "feature_breakdown": {
-              "digit_sum": 9,
-              "even_odd": "2:1",
-              "high_low": "1:2",
-              "unique_digits": 3,
-              "span": 6,
-              "gap_draws": 103,
-              "hazard_score": 1.0,
-              "flow_signal": "ไหลจาก 3 ตัวท้าย",
-              "pattern_label": "แต้ม 9 | คู่:คี่ 2:1 | ไหลจาก 3 ตัวท้าย"
+              "pattern_label": "แต้ม 8 | คู่:คี่ 1:2 | ไหลจาก 3 ตัวท้าย"
             }
           }
         ],
         "weights": {
-          "feature_pattern": 0.146,
-          "frequency": 0.146,
-          "markov": 0.271,
+          "feature_pattern": 0.125,
+          "frequency": 0.125,
+          "markov": 0.292,
           "arima": 0.083,
           "prophet": 0.08,
-          "lstm": 0.146,
-          "monte_carlo": 0.083
+          "lstm": 0.104,
+          "monte_carlo": 0.08
         },
         "positional_breakdown": [
           {
@@ -2137,15 +2139,15 @@
             "top_digits": [
               {
                 "digit": "9",
-                "probability": 12.1
+                "probability": 11.9
+              },
+              {
+                "digit": "4",
+                "probability": 11.4
               },
               {
                 "digit": "0",
-                "probability": 12.0
-              },
-              {
-                "digit": "7",
-                "probability": 11.8
+                "probability": 10.9
               }
             ]
           },
@@ -2155,15 +2157,15 @@
             "top_digits": [
               {
                 "digit": "1",
-                "probability": 12.2
+                "probability": 13.8
+              },
+              {
+                "digit": "7",
+                "probability": 11.7
               },
               {
                 "digit": "2",
-                "probability": 12.1
-              },
-              {
-                "digit": "6",
-                "probability": 11.1
+                "probability": 11.7
               }
             ]
           },
@@ -2172,16 +2174,16 @@
             "position_name": "หลักหน่วย",
             "top_digits": [
               {
-                "digit": "3",
-                "probability": 11.4
+                "digit": "1",
+                "probability": 13.2
               },
               {
                 "digit": "6",
-                "probability": 11.1
+                "probability": 10.6
               },
               {
-                "digit": "4",
-                "probability": 10.8
+                "digit": "8",
+                "probability": 10.5
               }
             ]
           }
@@ -2222,10 +2224,10 @@
           ],
           "top_predicted": [
             93,
-            99,
+            100,
             76,
-            75,
-            97
+            73,
+            98
           ],
           "top_number": "627"
         }

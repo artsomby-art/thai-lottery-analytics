@@ -1,7 +1,31 @@
 {
-  "last_updated": "2026-12-17",
-  "total_draws": 749,
+  "last_updated": "2027-01-02",
+  "total_draws": 750,
   "results": [
+    {
+      "date": "2027-01-02",
+      "date_thai": "2 มกราคม 2570",
+      "draw_id": "2027-01-02",
+      "first_prize": "669906",
+      "first": "669906",
+      "front_three": [
+        "540",
+        "585"
+      ],
+      "last_three_f": [
+        "540",
+        "585"
+      ],
+      "back_three": [
+        "190",
+        "270"
+      ],
+      "last_three_b": [
+        "190",
+        "270"
+      ],
+      "last_two": "52"
+    },
     {
       "date": "2026-12-17",
       "date_thai": "17 ธันวาคม 2569",
@@ -17980,6 +18004,30 @@
     }
   ],
   "draws": [
+    {
+      "date": "2027-01-02",
+      "date_thai": "2 มกราคม 2570",
+      "draw_id": "2027-01-02",
+      "first_prize": "669906",
+      "first": "669906",
+      "front_three": [
+        "540",
+        "585"
+      ],
+      "last_three_f": [
+        "540",
+        "585"
+      ],
+      "back_three": [
+        "190",
+        "270"
+      ],
+      "last_three_b": [
+        "190",
+        "270"
+      ],
+      "last_two": "52"
+    },
     {
       "date": "2026-12-17",
       "date_thai": "17 ธันวาคม 2569",
